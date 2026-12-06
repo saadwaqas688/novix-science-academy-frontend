@@ -102,7 +102,7 @@
   "10/physics/6": [
     {
       "url": "/notes/class-10/physics/ch-6.pdf",
-      "sizeBytes": 77191,
+      "sizeBytes": 121946,
       "part": "",
       "title": "Chapter notes"
     }
@@ -110,7 +110,7 @@
   "10/physics/7": [
     {
       "url": "/notes/class-10/physics/ch-7.pdf",
-      "sizeBytes": 70573,
+      "sizeBytes": 147261,
       "part": "",
       "title": "Chapter notes"
     }
@@ -118,7 +118,7 @@
   "10/physics/8": [
     {
       "url": "/notes/class-10/physics/ch-8.pdf",
-      "sizeBytes": 73673,
+      "sizeBytes": 155150,
       "part": "",
       "title": "Chapter notes"
     }
@@ -131,10 +131,18 @@
       "title": "Chapter notes"
     }
   ],
+  "11/computer/1": [
+    {
+      "url": "/notes/class-11/computer/ch-1.pdf",
+      "sizeBytes": 152510,
+      "part": "",
+      "title": "Chapter notes"
+    }
+  ],
   "9/chemistry/10": [
     {
       "url": "/notes/class-9/chemistry/ch-10.pdf",
-      "sizeBytes": 93759,
+      "sizeBytes": 106347,
       "part": "",
       "title": "Chapter notes"
     }
@@ -142,7 +150,7 @@
   "9/chemistry/11": [
     {
       "url": "/notes/class-9/chemistry/ch-11.pdf",
-      "sizeBytes": 102132,
+      "sizeBytes": 87897,
       "part": "",
       "title": "Chapter notes"
     }
@@ -150,7 +158,15 @@
   "9/chemistry/12": [
     {
       "url": "/notes/class-9/chemistry/ch-12.pdf",
-      "sizeBytes": 74307,
+      "sizeBytes": 82342,
+      "part": "",
+      "title": "Chapter notes"
+    }
+  ],
+  "9/chemistry/13": [
+    {
+      "url": "/notes/class-9/chemistry/ch-13.pdf",
+      "sizeBytes": 114647,
       "part": "",
       "title": "Chapter notes"
     }
@@ -158,7 +174,23 @@
   "9/chemistry/14": [
     {
       "url": "/notes/class-9/chemistry/ch-14.pdf",
-      "sizeBytes": 62315,
+      "sizeBytes": 101163,
+      "part": "",
+      "title": "Chapter notes"
+    }
+  ],
+  "9/computer/1": [
+    {
+      "url": "/notes/class-9/computer/ch-1.pdf",
+      "sizeBytes": 97714,
+      "part": "",
+      "title": "Chapter notes"
+    }
+  ],
+  "9/computer/2": [
+    {
+      "url": "/notes/class-9/computer/ch-2.pdf",
+      "sizeBytes": 85349,
       "part": "",
       "title": "Chapter notes"
     }
@@ -312,7 +344,7 @@
   "9/physics/3": [
     {
       "url": "/notes/class-9/physics/ch-3.pdf",
-      "sizeBytes": 69397,
+      "sizeBytes": 129229,
       "part": "",
       "title": "Chapter notes"
     }

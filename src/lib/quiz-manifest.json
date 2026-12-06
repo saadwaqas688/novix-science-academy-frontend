@@ -40,6 +40,67 @@
       }
     ]
   },
+  "11/computer/1": {
+    "url": "/quizzes/class-11/computer/ch-1.json",
+    "chapterTitle": "Computer Systems",
+    "quizzes": [
+      {
+        "id": "q1",
+        "topic": "Data Representation and Analog/Digital Signals",
+        "count": 17
+      },
+      {
+        "id": "q2",
+        "topic": "Logic Gates and Truth Tables",
+        "count": 27
+      },
+      {
+        "id": "q3",
+        "topic": "Boolean Identities, Functions, K-Map and Duality",
+        "count": 30
+      },
+      {
+        "id": "q4",
+        "topic": "SDLC and its Phases",
+        "count": 25
+      },
+      {
+        "id": "q5",
+        "topic": "Feasibility, Testing and Deployment Methods",
+        "count": 16
+      },
+      {
+        "id": "q6",
+        "topic": "Waterfall and Agile Models",
+        "count": 18
+      },
+      {
+        "id": "q7",
+        "topic": "Network Topology, Scalability and Reliability",
+        "count": 22
+      },
+      {
+        "id": "q8",
+        "topic": "Cloud Computing and Scalability",
+        "count": 17
+      },
+      {
+        "id": "q9",
+        "topic": "Cybersecurity Threats and Protection",
+        "count": 21
+      },
+      {
+        "id": "q10",
+        "topic": "Encryption and Cryptography",
+        "count": 15
+      },
+      {
+        "id": "q11",
+        "topic": "Exercise MCQs (Book)",
+        "count": 18
+      }
+    ]
+  },
   "9/chemistry/10": {
     "url": "/quizzes/class-9/chemistry/ch-10.json",
     "chapterTitle": "Acids, Bases and Salts",
@@ -171,6 +232,88 @@
         "id": "q4",
         "topic": "Exercise MCQs (Book)",
         "count": 5
+      }
+    ]
+  },
+  "9/computer/1": {
+    "url": "/quizzes/class-9/computer/ch-1.json",
+    "chapterTitle": "Computer Systems",
+    "quizzes": [
+      {
+        "id": "q1",
+        "topic": "History and Generations of Computers",
+        "count": 12
+      },
+      {
+        "id": "q2",
+        "topic": "Systems and Hardware Components",
+        "count": 12
+      },
+      {
+        "id": "q3",
+        "topic": "Von Neumann Architecture and Data Transmission",
+        "count": 12
+      },
+      {
+        "id": "q4",
+        "topic": "Computer Memory",
+        "count": 13
+      },
+      {
+        "id": "q5",
+        "topic": "Software and Programming Languages",
+        "count": 13
+      },
+      {
+        "id": "q6",
+        "topic": "Data Communication and Networks",
+        "count": 13
+      },
+      {
+        "id": "q7",
+        "topic": "OSI Model, Protocols and Internet",
+        "count": 12
+      },
+      {
+        "id": "q8",
+        "topic": "Exercise MCQs (Book)",
+        "count": 15
+      }
+    ]
+  },
+  "9/computer/2": {
+    "url": "/quizzes/class-9/computer/ch-2.json",
+    "chapterTitle": "Computational Thinking and Algorithms",
+    "quizzes": [
+      {
+        "id": "q1",
+        "topic": "Problems and Computing Problems",
+        "count": 13
+      },
+      {
+        "id": "q2",
+        "topic": "Problem Solving and IPO",
+        "count": 12
+      },
+      {
+        "id": "q3",
+        "topic": "Computational Thinking",
+        "count": 12
+      },
+      {
+        "id": "q4",
+        "topic": "Logical and Algorithmic Thinking",
+        "count": 12
+      },
+      {
+        "id": "q5",
+        "topic": "Flowcharts and Concept Maps",
+        "count": 13
+      },
+      {
+        "id": "q6",
+        "topic": "Exercise MCQs (Book)",
+        "count": 7
       }
     ]
   },

@@ -19,7 +19,7 @@ export default function CoursesPage() {
       <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
         {q.isLoading
           ? Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="aspect-[3/4]" />)
-          : q.data?.map((s) => <BookCard key={s.slug} s={s} cls={cls} locked={!user} />)}
+          : q.data?.filter((s) => s.chapterCount > 0 || cls === '9' || cls === '10').map((s) => <BookCard key={s.slug} s={s} cls={cls} locked={!user} />)}
       </div>
     </>
   );

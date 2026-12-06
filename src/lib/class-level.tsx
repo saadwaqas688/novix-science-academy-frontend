@@ -7,7 +7,7 @@ import { useAuth } from './auth';
 export const CLASSES: { id: ClassLevel; label: string; available: boolean }[] = [
   { id: '9', label: 'Class 9', available: true },
   { id: '10', label: 'Class 10', available: true },
-  { id: '11', label: 'Class 11', available: false },
+  { id: '11', label: 'Class 11', available: true },
   { id: '12', label: 'Class 12', available: false },
 ];
 

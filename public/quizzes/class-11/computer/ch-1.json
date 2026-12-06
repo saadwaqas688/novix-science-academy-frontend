@@ -1,0 +1,2596 @@
+{
+  "subject": "computer",
+  "classLevel": "11",
+  "chapter": 1,
+  "chapterTitle": "Computer Systems",
+  "quizzes": [
+    {
+      "id": "q1",
+      "topic": "Data Representation and Analog/Digital Signals",
+      "slos": [
+        "CS-11-A-01"
+      ],
+      "questions": [
+        {
+          "q": "Why is a computer called a digital machine?",
+          "options": [
+            "It works only with decimal numbers",
+            "It uses continuous signals",
+            "It has a digital display",
+            "It operates on digital data and binary logic (0s and 1s)"
+          ],
+          "answer": 3,
+          "explanation": "A computer is a digital machine because it operates on digital data and binary logic (0s and 1s)."
+        },
+        {
+          "q": "An electronic switch in a digital computer has how many states?",
+          "options": [
+            "One",
+            "Three",
+            "Two",
+            "Ten"
+          ],
+          "answer": 2,
+          "explanation": "A switch has only two states: ON (current flows) = 1 and OFF (no current) = 0."
+        },
+        {
+          "q": "In a digital computer, the OFF state of a switch (no current) represents:",
+          "options": [
+            "1",
+            "0",
+            "5",
+            "10"
+          ],
+          "answer": 1,
+          "explanation": "ON = 1 and OFF = 0."
+        },
+        {
+          "q": "A binary digit, 0 or 1, is referred to as a:",
+          "options": [
+            "Bit",
+            "Byte",
+            "Nibble",
+            "Word"
+          ],
+          "answer": 0,
+          "explanation": "A binary digit, 0 or 1, is referred to as a bit."
+        },
+        {
+          "q": "Groups of 1s and 0s used to represent data are known as:",
+          "options": [
+            "Alphanumeric code",
+            "Source code",
+            "Logic level",
+            "Binary code"
+          ],
+          "answer": 3,
+          "explanation": "Groups of 1s and 0s used to represent data are known as binary code, e.g. 1000100 may represent the letter D."
+        },
+        {
+          "q": "Codes that represent numbers, letters and special characters are known as:",
+          "options": [
+            "Binary codes",
+            "Logic codes",
+            "Alphanumeric codes",
+            "Machine codes"
+          ],
+          "answer": 2,
+          "explanation": "Codes that represent numbers, letters and special characters are known as alphanumeric codes."
+        },
+        {
+          "q": "What does ASCII stand for?",
+          "options": [
+            "American Standard Computer for Information Interchange",
+            "American Standard Code for Information Interchange",
+            "Advanced System Code for Information Interchange",
+            "American Signal Code for Internal Instructions"
+          ],
+          "answer": 1,
+          "explanation": "ASCII is the most commonly used alphanumeric code."
+        },
+        {
+          "q": "ASCII uses how many bits to represent a character?",
+          "options": [
+            "7 or 8 bits",
+            "4 bits",
+            "16 bits",
+            "32 bits"
+          ],
+          "answer": 0,
+          "explanation": "ASCII uses 7 or 8 bits to represent a character."
+        },
+        {
+          "q": "In digital circuits, +5 V represents:",
+          "options": [
+            "Logic 0 (LOW)",
+            "No signal",
+            "An analog value",
+            "Logic 1 (HIGH)"
+          ],
+          "answer": 3,
+          "explanation": "0 V = logic 0 (LOW) and +5 V = logic 1 (HIGH)."
+        },
+        {
+          "q": "Practically, a voltage between 0 and 0.8 V is treated as:",
+          "options": [
+            "Logic 1",
+            "Undefined",
+            "Logic 0",
+            "Analog signal"
+          ],
+          "answer": 2,
+          "explanation": "Practically, logic 0 is 0 to 0.8 V and logic 1 is 2 to 5 V."
+        },
+        {
+          "q": "Which of the following is a characteristic of a digital signal?",
+          "options": [
+            "It can take any value within a range",
+            "It represents information using distinct levels, such as 0 and 1",
+            "It varies continuously over time",
+            "It is always transmitted as sound waves"
+          ],
+          "answer": 1,
+          "explanation": "Digital signals are discrete, binary signals that use discrete values, typically 0 and 1."
+        },
+        {
+          "q": "Signals that vary smoothly over time and can take any value within a range are:",
+          "options": [
+            "Analog signals",
+            "Digital signals",
+            "Binary signals",
+            "Discrete signals"
+          ],
+          "answer": 0,
+          "explanation": "Analog signals are continuous signals that vary smoothly over time."
+        },
+        {
+          "q": "Which of the following is an example of an analog signal?",
+          "options": [
+            "MP3 audio",
+            "JPEG image",
+            "Binary code",
+            "Human speech"
+          ],
+          "answer": 3,
+          "explanation": "Examples of analog signals: human speech, audio cassette, VHS video, analog temperature readings."
+        },
+        {
+          "q": "Which of the following is an example of a digital signal?",
+          "options": [
+            "VHS video",
+            "Audio cassette",
+            "MP4 video",
+            "Human speech"
+          ],
+          "answer": 2,
+          "explanation": "Examples of digital signals: binary code, MP3, JPEG, MP4."
+        },
+        {
+          "q": "Which signal is more resistant to noise and interference?",
+          "options": [
+            "Analog signal",
+            "Digital signal",
+            "Both equally",
+            "Neither"
+          ],
+          "answer": 1,
+          "explanation": "Analog signals are susceptible to noise; digital signals are more resistant to noise."
+        },
+        {
+          "q": "When an analog recording is copied many times, what happens?",
+          "options": [
+            "Quality is lost",
+            "Quality improves",
+            "No quality loss",
+            "It becomes a digital signal"
+          ],
+          "answer": 0,
+          "explanation": "Copying/storage: analog - quality loss; digital - no quality loss."
+        },
+        {
+          "q": "A music file is sent over a long distance. Which form will reach with less degradation?",
+          "options": [
+            "Analog",
+            "Both degrade equally",
+            "Neither can be sent",
+            "Digital"
+          ],
+          "answer": 3,
+          "explanation": "Digital signals travel long distances with less degradation; analog signals degrade over long distances."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "topic": "Logic Gates and Truth Tables",
+      "slos": [
+        "CS-11-A-01"
+      ],
+      "questions": [
+        {
+          "q": "Logic gates are the building blocks of:",
+          "options": [
+            "Analog circuits",
+            "Operating systems",
+            "Digital circuits",
+            "Networks"
+          ],
+          "answer": 2,
+          "explanation": "Logic gates are building blocks of digital circuits."
+        },
+        {
+          "q": "A logic gate produces how many outputs?",
+          "options": [
+            "Two outputs",
+            "A single output",
+            "Three outputs",
+            "As many as its inputs"
+          ],
+          "answer": 1,
+          "explanation": "A logic gate has two or more inputs and produces a single output, LOW (0) or HIGH (1)."
+        },
+        {
+          "q": "Which gate gives output 1 only when all inputs are 1?",
+          "options": [
+            "AND gate",
+            "OR gate",
+            "NOR gate",
+            "XOR gate"
+          ],
+          "answer": 0,
+          "explanation": "AND: output is 1 only when all inputs are 1. F = x.y"
+        },
+        {
+          "q": "Which gate gives output 1 when any input is 1?",
+          "options": [
+            "AND gate",
+            "NAND gate",
+            "NOT gate",
+            "OR gate"
+          ],
+          "answer": 3,
+          "explanation": "OR: output is 1 when any input is 1. F = x + y"
+        },
+        {
+          "q": "Which gate is also called an inverter?",
+          "options": [
+            "AND gate",
+            "OR gate",
+            "NOT gate",
+            "XOR gate"
+          ],
+          "answer": 2,
+          "explanation": "NOT is a single input gate (inverter); it converts LOW to HIGH and vice versa."
+        },
+        {
+          "q": "Which gate has only one input?",
+          "options": [
+            "AND",
+            "NOT",
+            "NAND",
+            "XOR"
+          ],
+          "answer": 1,
+          "explanation": "NOT is a single input gate."
+        },
+        {
+          "q": "A NAND gate is equal to:",
+          "options": [
+            "AND followed by NOT",
+            "OR followed by NOT",
+            "NOT followed by AND",
+            "XOR followed by NOT"
+          ],
+          "answer": 0,
+          "explanation": "NAND: AND followed by NOT; output is 0 only when all inputs are 1."
+        },
+        {
+          "q": "Which gate gives output 0 only when all inputs are 1?",
+          "options": [
+            "NOR gate",
+            "AND gate",
+            "XNOR gate",
+            "NAND gate"
+          ],
+          "answer": 3,
+          "explanation": "NAND: output is 0 only when all inputs are 1."
+        },
+        {
+          "q": "Which gate gives output 0 when any input is 1?",
+          "options": [
+            "NAND gate",
+            "OR gate",
+            "NOR gate",
+            "XOR gate"
+          ],
+          "answer": 2,
+          "explanation": "NOR: OR followed by NOT; output is 0 when any input is 1."
+        },
+        {
+          "q": "Which gate gives output 1 only when the two inputs are different?",
+          "options": [
+            "XNOR gate",
+            "XOR gate",
+            "AND gate",
+            "NOR gate"
+          ],
+          "answer": 1,
+          "explanation": "XOR: output is 1 only when the two inputs are different. F = x'y + xy'"
+        },
+        {
+          "q": "Which gate gives output 1 only when the two inputs are the same?",
+          "options": [
+            "XNOR gate",
+            "XOR gate",
+            "OR gate",
+            "NAND gate"
+          ],
+          "answer": 0,
+          "explanation": "XNOR: output is 1 only when the two inputs are the same."
+        },
+        {
+          "q": "Which one of the following gates has an output F = x.y?",
+          "options": [
+            "OR",
+            "NAND",
+            "NOR",
+            "AND"
+          ],
+          "answer": 3,
+          "explanation": "In expressions, (.) means AND."
+        },
+        {
+          "q": "In Boolean expressions, the (+) sign means:",
+          "options": [
+            "Addition",
+            "AND",
+            "OR",
+            "NOT"
+          ],
+          "answer": 2,
+          "explanation": "(+) means OR, not addition; (.) means AND and prime (′) means NOT."
+        },
+        {
+          "q": "The expression F = (x + y)′ represents which gate?",
+          "options": [
+            "NAND",
+            "NOR",
+            "OR",
+            "XNOR"
+          ],
+          "answer": 1,
+          "explanation": "NOR: F = (x + y)′."
+        },
+        {
+          "q": "The expression F = x′y + xy′ represents which gate?",
+          "options": [
+            "XOR",
+            "XNOR",
+            "NOR",
+            "AND"
+          ],
+          "answer": 0,
+          "explanation": "XOR: F = x′y + xy′."
+        },
+        {
+          "q": "If x = 1 and y = 1, the output of an XOR gate is:",
+          "options": [
+            "1",
+            "Undefined",
+            "2",
+            "0"
+          ],
+          "answer": 3,
+          "explanation": "XOR gives 1 only when inputs are different; 1 and 1 are the same, so output is 0."
+        },
+        {
+          "q": "If x = 0 and y = 0, the output of a NOR gate is:",
+          "options": [
+            "0",
+            "Undefined",
+            "1",
+            "Same as input"
+          ],
+          "answer": 2,
+          "explanation": "NOR gives 0 when any input is 1; with both inputs 0, output is 1."
+        },
+        {
+          "q": "If x = 1 and y = 1, the output of a NAND gate is:",
+          "options": [
+            "1",
+            "0",
+            "Undefined",
+            "Same as AND"
+          ],
+          "answer": 1,
+          "explanation": "NAND output is 0 only when all inputs are 1."
+        },
+        {
+          "q": "If x = 0 and y = 1, the output of an AND gate is:",
+          "options": [
+            "0",
+            "1",
+            "Undefined",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "AND gives 1 only when all inputs are 1."
+        },
+        {
+          "q": "Which gate symbol is a D-shape?",
+          "options": [
+            "OR",
+            "NOT",
+            "XOR",
+            "AND"
+          ],
+          "answer": 3,
+          "explanation": "AND: D-shape; OR: curved shield; NOT: triangle with a small circle."
+        },
+        {
+          "q": "A small circle at the output of a gate symbol shows:",
+          "options": [
+            "Amplification",
+            "Two outputs",
+            "Inversion (NOT)",
+            "A clock signal"
+          ],
+          "answer": 2,
+          "explanation": "NAND/NOR are AND/OR with a small circle (inversion) at the output."
+        },
+        {
+          "q": "The XOR symbol is an OR symbol with:",
+          "options": [
+            "A small circle at the output",
+            "An extra curved line at the input side",
+            "A triangle at the input",
+            "A D-shape"
+          ],
+          "answer": 1,
+          "explanation": "XOR: OR with an extra curved line at the input side; XNOR: XOR with a small circle."
+        },
+        {
+          "q": "A truth table shows the output of a logic circuit for:",
+          "options": [
+            "All possible combinations of inputs",
+            "Only one input combination",
+            "Only HIGH inputs",
+            "Only LOW inputs"
+          ],
+          "answer": 0,
+          "explanation": "A truth table shows the output for all possible combinations of inputs using 1 for HIGH and 0 for LOW."
+        },
+        {
+          "q": "In a truth table, the input columns are written in the order of:",
+          "options": [
+            "Decimal counting",
+            "Random order",
+            "Descending outputs",
+            "Binary counting"
+          ],
+          "answer": 3,
+          "explanation": "Input columns are in the order of binary counting; the output is in the right-most column."
+        },
+        {
+          "q": "How many rows (input combinations) does the truth table of a 3-input circuit have?",
+          "options": [
+            "3",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "explanation": "For 3 inputs there are 2³ = 8 combinations."
+        },
+        {
+          "q": "Two switches are connected so that a bulb glows only when both switches are ON. This works like which gate?",
+          "options": [
+            "OR",
+            "AND",
+            "NOT",
+            "XOR"
+          ],
+          "answer": 1,
+          "explanation": "AND: output is 1 only when all inputs are 1."
+        },
+        {
+          "q": "A staircase light can be turned ON or OFF from either of two switches; it is ON when the switches are in different positions. Which gate does this behave like?",
+          "options": [
+            "XOR",
+            "AND",
+            "NOR",
+            "NAND"
+          ],
+          "answer": 0,
+          "explanation": "XOR: output is 1 only when the two inputs are different."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "topic": "Boolean Identities, Functions, K-Map and Duality",
+      "slos": [
+        "CS-11-A-01"
+      ],
+      "questions": [
+        {
+          "q": "Expressions that are always true, regardless of the values of the variables, are called:",
+          "options": [
+            "Boolean functions",
+            "Truth tables",
+            "Logic gates",
+            "Boolean identities"
+          ],
+          "answer": 3,
+          "explanation": "Boolean identities are always true and are used to simplify Boolean expressions."
+        },
+        {
+          "q": "A + 0 = ?",
+          "options": [
+            "0",
+            "1",
+            "A",
+            "A′"
+          ],
+          "answer": 2,
+          "explanation": "Identity law: A + 0 = A."
+        },
+        {
+          "q": "A + 1 = ?",
+          "options": [
+            "A",
+            "1",
+            "0",
+            "A′"
+          ],
+          "answer": 1,
+          "explanation": "Domination law: A + 1 = 1."
+        },
+        {
+          "q": "A . A′ = ?",
+          "options": [
+            "0",
+            "1",
+            "A",
+            "A′"
+          ],
+          "answer": 0,
+          "explanation": "Complement law: A.A′ = 0."
+        },
+        {
+          "q": "A + A′ = ?",
+          "options": [
+            "0",
+            "A",
+            "A′",
+            "1"
+          ],
+          "answer": 3,
+          "explanation": "Complement law: A + A′ = 1."
+        },
+        {
+          "q": "A + A = ?",
+          "options": [
+            "2A",
+            "1",
+            "A",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "Idempotent law: A + A = A."
+        },
+        {
+          "q": "Given the Boolean expression A + A.B, which of the following simplifies it correctly?",
+          "options": [
+            "B",
+            "A",
+            "A + B",
+            "A.B"
+          ],
+          "answer": 1,
+          "explanation": "Absorption law: A + (A.B) = A."
+        },
+        {
+          "q": "A.(A + B) = ?",
+          "options": [
+            "A",
+            "B",
+            "A.B",
+            "A + B"
+          ],
+          "answer": 0,
+          "explanation": "Absorption law: A.(A + B) = A."
+        },
+        {
+          "q": "According to De Morgan's law, (A + B)′ = ?",
+          "options": [
+            "A′ + B′",
+            "A + B",
+            "A.B",
+            "A′.B′"
+          ],
+          "answer": 3,
+          "explanation": "De Morgan's law: (A + B)′ = A′.B′ and (A.B)′ = A′ + B′."
+        },
+        {
+          "q": "According to De Morgan's law, (A.B)′ = ?",
+          "options": [
+            "A′.B′",
+            "A.B",
+            "A′ + B′",
+            "A + B"
+          ],
+          "answer": 2,
+          "explanation": "De Morgan's law: (A.B)′ = A′ + B′."
+        },
+        {
+          "q": "A Boolean function is formed with binary variables, logical operators (OR, AND, NOT), parentheses and:",
+          "options": [
+            "Decimal numbers",
+            "Equal sign",
+            "Flowchart symbols",
+            "Keys"
+          ],
+          "answer": 1,
+          "explanation": "A Boolean function is an expression formed with binary variables, the logical operators, parentheses and equal sign."
+        },
+        {
+          "q": "When a Boolean function is converted into a circuit, each product term needs:",
+          "options": [
+            "An AND gate",
+            "An OR gate",
+            "A NOT gate",
+            "An XOR gate"
+          ],
+          "answer": 0,
+          "explanation": "Each product term needs an AND gate, each complemented variable needs a NOT gate, and the terms are joined by an OR gate."
+        },
+        {
+          "q": "In converting F = x.y′ + x′.z into a circuit, the two product terms are joined by:",
+          "options": [
+            "An AND gate",
+            "A NOT gate",
+            "A NAND gate",
+            "An OR gate"
+          ],
+          "answer": 3,
+          "explanation": "The terms are joined by an OR gate."
+        },
+        {
+          "q": "How many NOT gates are needed for F = x.y.z′?",
+          "options": [
+            "0",
+            "2",
+            "1",
+            "3"
+          ],
+          "answer": 2,
+          "explanation": "Each complemented variable needs a NOT gate; only z is complemented."
+        },
+        {
+          "q": "Who introduced the Karnaugh Map?",
+          "options": [
+            "George Boole",
+            "Maurice Karnaugh",
+            "Claude Shannon",
+            "John von Neumann"
+          ],
+          "answer": 1,
+          "explanation": "K-Map was introduced by Maurice Karnaugh in 1953."
+        },
+        {
+          "q": "A K-Map is a pictorial form of a:",
+          "options": [
+            "Truth table",
+            "Flowchart",
+            "Network",
+            "Logic gate"
+          ],
+          "answer": 0,
+          "explanation": "K-Map is a pictorial form of a truth table used to simplify Boolean functions."
+        },
+        {
+          "q": "The main purpose of a K-Map is to:",
+          "options": [
+            "Draw flowcharts",
+            "Encrypt data",
+            "Store binary data",
+            "Simplify Boolean functions"
+          ],
+          "answer": 3,
+          "explanation": "A simplified function needs fewer gates and costs less."
+        },
+        {
+          "q": "A three-variable K-Map has how many cells?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "16"
+          ],
+          "answer": 2,
+          "explanation": "A three-variable K-map has 2³ = 8 cells."
+        },
+        {
+          "q": "A two-variable K-Map has how many cells?",
+          "options": [
+            "2",
+            "4",
+            "8",
+            "16"
+          ],
+          "answer": 1,
+          "explanation": "A two-variable K-map has 2² = 4 cells."
+        },
+        {
+          "q": "In a K-Map, 1s can be grouped:",
+          "options": [
+            "Horizontally or vertically, not diagonally",
+            "Only diagonally",
+            "In groups of 3",
+            "Only in single cells"
+          ],
+          "answer": 0,
+          "explanation": "Make groups of 4 or 2 (horizontal/vertical, not diagonal; may overlap and wrap around)."
+        },
+        {
+          "q": "In a K-Map group, which variable is eliminated?",
+          "options": [
+            "The variable that appears only once",
+            "The first variable",
+            "All variables",
+            "The variable that appears in both normal and complemented form"
+          ],
+          "answer": 3,
+          "explanation": "Eliminate the variable that appears in both normal and complemented form."
+        },
+        {
+          "q": "In a three-variable K-Map, how many variables change between adjacent cells?",
+          "options": [
+            "Two",
+            "Three",
+            "Only one",
+            "None"
+          ],
+          "answer": 2,
+          "explanation": "Only one variable changes between adjacent cells."
+        },
+        {
+          "q": "Using K-Map, F = A′B + AB′ + AB simplifies to:",
+          "options": [
+            "A.B",
+            "A + B",
+            "A′ + B′",
+            "1"
+          ],
+          "answer": 1,
+          "explanation": "Horizontal group gives A, vertical group gives B, so F = A + B."
+        },
+        {
+          "q": "F = A.B + A.B′ simplifies to:",
+          "options": [
+            "A",
+            "B",
+            "A + B",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "B appears in both normal and complemented form, so B is eliminated: F = A."
+        },
+        {
+          "q": "The dual of a Boolean expression is obtained by interchanging AND and OR operators and interchanging:",
+          "options": [
+            "A and B",
+            "Inputs and outputs",
+            "Rows and columns",
+            "0 and 1"
+          ],
+          "answer": 3,
+          "explanation": "The dual is obtained by interchanging AND (.) and OR (+) and interchanging 0 and 1."
+        },
+        {
+          "q": "What is the dual of A.1 = A?",
+          "options": [
+            "A + 1 = 1",
+            "A.0 = 0",
+            "A + 0 = A",
+            "A.A′ = 0"
+          ],
+          "answer": 2,
+          "explanation": "Interchange (.) with (+) and 1 with 0."
+        },
+        {
+          "q": "What is the dual of A.0 = 0?",
+          "options": [
+            "A + 0 = A",
+            "A + 1 = 1",
+            "A.1 = A",
+            "A + A = A"
+          ],
+          "answer": 1,
+          "explanation": "Interchange (.) with (+) and 0 with 1."
+        },
+        {
+          "q": "If a Boolean expression is true, its dual is:",
+          "options": [
+            "Also true",
+            "Always false",
+            "Sometimes true",
+            "Undefined"
+          ],
+          "answer": 0,
+          "explanation": "If an expression is true, its dual is also true."
+        },
+        {
+          "q": "Circuits built from logic gates that store binary data are:",
+          "options": [
+            "Encoders",
+            "Truth tables",
+            "K-Maps",
+            "Flip-flops and latches"
+          ],
+          "answer": 3,
+          "explanation": "Flip-flops and latches store binary data; they are used in memory circuits."
+        },
+        {
+          "q": "Which of the following is a use of logic gates?",
+          "options": [
+            "Writing a user story",
+            "Feasibility study",
+            "Traffic light control",
+            "Phishing"
+          ],
+          "answer": 2,
+          "explanation": "Uses: memory circuits, encoding/decoding, encryption, calculators, traffic lights, robotics, security, home automation."
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "topic": "SDLC and its Phases",
+      "slos": [
+        "CS-11-A-02"
+      ],
+      "questions": [
+        {
+          "q": "SDLC stands for:",
+          "options": [
+            "System Design Life Cycle",
+            "Software Development Life Cycle",
+            "Software Design Logic Chart",
+            "System Development Logic Cycle"
+          ],
+          "answer": 1,
+          "explanation": "SDLC is the process of planning, writing, modifying and maintaining software through a series of phases."
+        },
+        {
+          "q": "The primary purpose of SDLC is to:",
+          "options": [
+            "Provide a framework for planning and controlling the creation of software",
+            "Design logic circuits",
+            "Protect networks from attacks",
+            "Simplify Boolean functions"
+          ],
+          "answer": 0,
+          "explanation": "It provides a framework for planning and controlling the creation of software."
+        },
+        {
+          "q": "Which is the first phase of SDLC?",
+          "options": [
+            "Planning",
+            "Design",
+            "Testing",
+            "Defining the problem"
+          ],
+          "answer": 3,
+          "explanation": "Phases start with defining the problem, then planning, feasibility study, analysis ..."
+        },
+        {
+          "q": "Which is the last phase of SDLC?",
+          "options": [
+            "Deployment",
+            "Documentation",
+            "Maintenance/Support",
+            "Testing"
+          ],
+          "answer": 2,
+          "explanation": "The last phase is maintenance/support."
+        },
+        {
+          "q": "In which phase are the requirements documented and approved by the customer?",
+          "options": [
+            "Coding",
+            "Defining the problem",
+            "Testing",
+            "Maintenance"
+          ],
+          "answer": 1,
+          "explanation": "The problem is clearly defined and the requirements are documented and approved by the customer."
+        },
+        {
+          "q": "In which phase are resources (personnel and costs) estimated and a project plan sent to management?",
+          "options": [
+            "Planning",
+            "Design",
+            "Coding",
+            "Deployment"
+          ],
+          "answer": 0,
+          "explanation": "Planning: project goal identified, resources estimated, plan sent for approval."
+        },
+        {
+          "q": "Which phase checks whether a proposed system is technically, economically, legally and operationally feasible?",
+          "options": [
+            "Design",
+            "Testing",
+            "Documentation",
+            "Feasibility study"
+          ],
+          "answer": 3,
+          "explanation": "Feasibility study evaluates a proposed system within the estimated cost and time."
+        },
+        {
+          "q": "In which phase does the team determine end-user requirements and study the existing system?",
+          "options": [
+            "Coding",
+            "Deployment",
+            "Analysis",
+            "Maintenance"
+          ],
+          "answer": 2,
+          "explanation": "Analysis: end-user requirements are determined and the existing system is studied."
+        },
+        {
+          "q": "Gathering, analyzing, documenting and managing requirements is called:",
+          "options": [
+            "Debugging",
+            "Requirement engineering",
+            "Deployment",
+            "Benchmarking"
+          ],
+          "answer": 1,
+          "explanation": "Requirement engineering makes sure the software meets the needs of stakeholders."
+        },
+        {
+          "q": "Interviews, surveys, observation and document analysis are techniques of:",
+          "options": [
+            "Requirement gathering",
+            "Requirement validation",
+            "Testing",
+            "Deployment"
+          ],
+          "answer": 0,
+          "explanation": "Requirement gathering identifies stakeholder needs by these techniques."
+        },
+        {
+          "q": "Reviewing the gathered requirements for completeness and accuracy is called:",
+          "options": [
+            "Requirement gathering",
+            "Requirements management",
+            "Coding",
+            "Requirement validation"
+          ],
+          "answer": 3,
+          "explanation": "Validation: reviewing gathered requirements for completeness and accuracy."
+        },
+        {
+          "q": "In which phase is the system architecture planned using UML, algorithms and flowcharts?",
+          "options": [
+            "Coding",
+            "Analysis",
+            "Design",
+            "Maintenance"
+          ],
+          "answer": 2,
+          "explanation": "Design: system architecture planned; detailed specifications created from requirements."
+        },
+        {
+          "q": "UML stands for:",
+          "options": [
+            "Universal Machine Language",
+            "Unified Modeling Language",
+            "Unified Machine Logic",
+            "User Modeling Language"
+          ],
+          "answer": 1,
+          "explanation": "UML is a standard visual modeling language to communicate and visualize a system."
+        },
+        {
+          "q": "Reusable solutions to common design problems are called:",
+          "options": [
+            "Design patterns",
+            "Algorithms",
+            "User stories",
+            "Sprints"
+          ],
+          "answer": 0,
+          "explanation": "Design patterns make software maintainable and scalable."
+        },
+        {
+          "q": "A step-by-step procedure to solve a problem is called:",
+          "options": [
+            "A flowchart",
+            "A protocol",
+            "A topology",
+            "An algorithm"
+          ],
+          "answer": 3,
+          "explanation": "An algorithm is a step-by-step procedure; a flowchart is its diagrammatic representation."
+        },
+        {
+          "q": "Which flowchart symbol is used for a decision such as \"Marks < 33?\"",
+          "options": [
+            "Oval",
+            "Rectangle",
+            "Diamond",
+            "Parallelogram"
+          ],
+          "answer": 2,
+          "explanation": "Diamond (decision): a question with Yes/No answer."
+        },
+        {
+          "q": "Which flowchart symbol shows input or output?",
+          "options": [
+            "Diamond",
+            "Parallelogram",
+            "Oval",
+            "Circle"
+          ],
+          "answer": 1,
+          "explanation": "Parallelogram: input data or output results."
+        },
+        {
+          "q": "Which flowchart symbol shows the start or end of a program?",
+          "options": [
+            "Oval (terminal)",
+            "Rectangle",
+            "Diamond",
+            "Circle"
+          ],
+          "answer": 0,
+          "explanation": "Oval: terminal, start or end of the program."
+        },
+        {
+          "q": "In which phase do developers translate the design into code?",
+          "options": [
+            "Design",
+            "Testing",
+            "Planning",
+            "Development/Coding"
+          ],
+          "answer": 3,
+          "explanation": "Developers translate the design into code using a programming language."
+        },
+        {
+          "q": "Removing errors (bugs) found in testing is called:",
+          "options": [
+            "Deployment",
+            "Validation",
+            "Debugging",
+            "Encryption"
+          ],
+          "answer": 2,
+          "explanation": "All parts are tested to detect errors (bugs); removing these errors is called debugging."
+        },
+        {
+          "q": "In which phase is the finalized software installed, handed over and users trained?",
+          "options": [
+            "Documentation",
+            "Deployment/Implementation",
+            "Analysis",
+            "Design"
+          ],
+          "answer": 1,
+          "explanation": "Deployment: software installed and handed over; users trained; old system converted."
+        },
+        {
+          "q": "Changing from the old system to the new one is called:",
+          "options": [
+            "Conversion",
+            "Debugging",
+            "Validation",
+            "Iteration"
+          ],
+          "answer": 0,
+          "explanation": "Changing from the old system to the new one is called conversion."
+        },
+        {
+          "q": "A detailed record of the system design used for communication and diagnosing errors is:",
+          "options": [
+            "Deployment",
+            "Maintenance",
+            "Planning",
+            "Documentation"
+          ],
+          "answer": 3,
+          "explanation": "Documentation helps in communication, diagnosing errors and making changes."
+        },
+        {
+          "q": "In which phase is the system monitored continually and repaired, modified or enhanced?",
+          "options": [
+            "Deployment",
+            "Testing",
+            "Maintenance/Support",
+            "Feasibility study"
+          ],
+          "answer": 2,
+          "explanation": "Maintenance/Support: system monitored; repair, modification or enhancement made."
+        },
+        {
+          "q": "A school library system is designed, coded and tested. In which phase are the library staff trained to use it?",
+          "options": [
+            "Analysis",
+            "Deployment/Implementation",
+            "Design",
+            "Planning"
+          ],
+          "answer": 1,
+          "explanation": "In deployment, users are trained and the old system is converted to the new one."
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "topic": "Feasibility, Testing and Deployment Methods",
+      "slos": [
+        "CS-11-A-02"
+      ],
+      "questions": [
+        {
+          "q": "Which feasibility checks whether the required hardware, software and tools are available?",
+          "options": [
+            "Technical",
+            "Economic",
+            "Legal",
+            "Schedule"
+          ],
+          "answer": 0,
+          "explanation": "Technical feasibility checks the availability of required technology and tools."
+        },
+        {
+          "q": "Which feasibility compares costs and benefits?",
+          "options": [
+            "Technical",
+            "Operational",
+            "Legal",
+            "Economic"
+          ],
+          "answer": 3,
+          "explanation": "Economic feasibility checks financial viability by comparing costs and benefits."
+        },
+        {
+          "q": "A hospital finds that the cost of the proposed software exceeds its budget. Which feasibility has failed?",
+          "options": [
+            "Operational feasibility",
+            "Technical feasibility",
+            "Economic feasibility",
+            "Legal feasibility"
+          ],
+          "answer": 2,
+          "explanation": "Economic feasibility checks financial viability (costs vs benefits)."
+        },
+        {
+          "q": "A company checks that a proposed project meets all relevant government laws and regulations. This is:",
+          "options": [
+            "Economic feasibility",
+            "Legal feasibility",
+            "Technical feasibility",
+            "Operational feasibility"
+          ],
+          "answer": 1,
+          "explanation": "Legal feasibility checks compliance with laws, regulations and standards."
+        },
+        {
+          "q": "Which feasibility checks whether the system fits the organization's processes and goals?",
+          "options": [
+            "Operational",
+            "Technical",
+            "Economic",
+            "Schedule"
+          ],
+          "answer": 0,
+          "explanation": "Operational feasibility checks the fit with the organization's processes and goals."
+        },
+        {
+          "q": "Which feasibility checks whether the system can be completed within the given time?",
+          "options": [
+            "Legal",
+            "Economic",
+            "Technical",
+            "Schedule"
+          ],
+          "answer": 3,
+          "explanation": "Schedule feasibility checks completion within the given time."
+        },
+        {
+          "q": "In black box testing, the tester:",
+          "options": [
+            "Tests each statement and code path",
+            "Reviews the source code for syntax errors",
+            "Does not know the internal code and checks outputs for given inputs",
+            "Traces function calls with debugging tools"
+          ],
+          "answer": 2,
+          "explanation": "Black box: internal code not known; outputs checked for given inputs."
+        },
+        {
+          "q": "In white-box testing, what is the investigator primarily concerned with?",
+          "options": [
+            "Evaluating software based on input and output without viewing code",
+            "Examining internal code structure and logic flow",
+            "Testing user interface design only",
+            "Training the users"
+          ],
+          "answer": 1,
+          "explanation": "White box: the tester knows the internal code and tests each statement and code path."
+        },
+        {
+          "q": "Which of the following is an example of black box testing?",
+          "options": [
+            "Typing login details and clicking the button to reach the dashboard",
+            "Reviewing the source code to find syntax errors",
+            "Tracing function calls with debugging tools",
+            "Checking every code path of a function"
+          ],
+          "answer": 0,
+          "explanation": "Black box testing checks outputs for given inputs, e.g. login with valid/invalid password."
+        },
+        {
+          "q": "Which deployment method runs the old and new system at the same time?",
+          "options": [
+            "Direct",
+            "Phased",
+            "Pilot",
+            "Parallel"
+          ],
+          "answer": 3,
+          "explanation": "Parallel: old and new systems run together for some time."
+        },
+        {
+          "q": "In which deployment method is the old system replaced by the new system at once?",
+          "options": [
+            "Parallel",
+            "Phased",
+            "Direct",
+            "Pilot"
+          ],
+          "answer": 2,
+          "explanation": "Direct: the old system is replaced by the new system at once."
+        },
+        {
+          "q": "A bank wants no risk of losing transactions while changing its software. The best deployment method is:",
+          "options": [
+            "Direct",
+            "Parallel",
+            "Pilot",
+            "Phased"
+          ],
+          "answer": 1,
+          "explanation": "Parallel deployment suits critical systems such as banks or payroll."
+        },
+        {
+          "q": "A university introduces a new system module by module while the old system is phased out. This is:",
+          "options": [
+            "Phased deployment",
+            "Direct deployment",
+            "Pilot deployment",
+            "Parallel deployment"
+          ],
+          "answer": 0,
+          "explanation": "Phased: the new system is introduced step by step."
+        },
+        {
+          "q": "A company with many branches first gives the new system to one branch, then to all. This is:",
+          "options": [
+            "Phased deployment",
+            "Direct deployment",
+            "Parallel deployment",
+            "Pilot deployment"
+          ],
+          "answer": 3,
+          "explanation": "Pilot: the new system is first given to a small user group, then to all."
+        },
+        {
+          "q": "A small shop replaces its old billing software with a new one overnight. Which method is used?",
+          "options": [
+            "Parallel",
+            "Pilot",
+            "Direct",
+            "Phased"
+          ],
+          "answer": 2,
+          "explanation": "Direct deployment suits small/simple systems."
+        },
+        {
+          "q": "Which deployment method is the most risky if the new system fails?",
+          "options": [
+            "Parallel",
+            "Direct",
+            "Pilot",
+            "Phased"
+          ],
+          "answer": 1,
+          "explanation": "In direct deployment the old system is replaced at once, so there is no fallback."
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "topic": "Waterfall and Agile Models",
+      "slos": [
+        "CS-11-A-02"
+      ],
+      "questions": [
+        {
+          "q": "Which model is sequential (linear), with phases flowing downwards?",
+          "options": [
+            "Waterfall model",
+            "Agile model",
+            "Spiral model",
+            "Incremental model"
+          ],
+          "answer": 0,
+          "explanation": "In the Waterfall model each phase is completed before the next begins and phases do not overlap."
+        },
+        {
+          "q": "In the Waterfall model, phases:",
+          "options": [
+            "Overlap with each other",
+            "Are repeated in sprints",
+            "Can start in any order",
+            "Do not overlap"
+          ],
+          "answer": 3,
+          "explanation": "Each phase is completed before the next begins."
+        },
+        {
+          "q": "In the Waterfall model, the requirements are documented in the:",
+          "options": [
+            "SDD",
+            "Product backlog",
+            "SRS (Software Requirement Specification)",
+            "Sprint review"
+          ],
+          "answer": 2,
+          "explanation": "Requirements are documented in the SRS."
+        },
+        {
+          "q": "In the Waterfall model, the design is stored in the:",
+          "options": [
+            "SRS",
+            "SDD (Software Design Document)",
+            "Sprint backlog",
+            "User story"
+          ],
+          "answer": 1,
+          "explanation": "Design is stored in the SDD."
+        },
+        {
+          "q": "Fixing errors after delivery is called:",
+          "options": [
+            "Corrective maintenance",
+            "Perfective maintenance",
+            "Requirement validation",
+            "Deployment"
+          ],
+          "answer": 0,
+          "explanation": "Maintenance is corrective (fixing errors) or perfective (enhancing functions)."
+        },
+        {
+          "q": "Which is a disadvantage of the Waterfall model?",
+          "options": [
+            "Limited documentation",
+            "Depends on customer availability",
+            "Scope creep",
+            "Inflexible to changes"
+          ],
+          "answer": 3,
+          "explanation": "Waterfall disadvantages: inflexible, long delivery time, late defect detection, high risk."
+        },
+        {
+          "q": "Which is an advantage of the Waterfall model?",
+          "options": [
+            "Flexible to changing requirements",
+            "Early and incremental delivery",
+            "Cost and release date are estimated in advance",
+            "Continuous client involvement"
+          ],
+          "answer": 2,
+          "explanation": "Waterfall advantages: easy to understand, phases clearly defined, cost/date estimated, well documented."
+        },
+        {
+          "q": "Which software development model is characterized by iterative development and frequent updates?",
+          "options": [
+            "Waterfall model",
+            "Agile model",
+            "Feasibility model",
+            "Design model"
+          ],
+          "answer": 1,
+          "explanation": "Agile is an iterative and incremental model."
+        },
+        {
+          "q": "In the Agile model, short development cycles are called:",
+          "options": [
+            "Sprints",
+            "Phases",
+            "Backlogs",
+            "Modules"
+          ],
+          "answer": 0,
+          "explanation": "Software is developed in short cycles called sprints."
+        },
+        {
+          "q": "In Agile, requirements are written as:",
+          "options": [
+            "SRS",
+            "SDD",
+            "Flowcharts",
+            "User stories"
+          ],
+          "answer": 3,
+          "explanation": "Requirements are written as user stories."
+        },
+        {
+          "q": "In Agile, tasks for each sprint are pulled from the product backlog into the:",
+          "options": [
+            "SRS",
+            "SDD",
+            "Sprint backlog",
+            "Sprint review"
+          ],
+          "answer": 2,
+          "explanation": "Tasks are pulled from the product backlog into the sprint backlog."
+        },
+        {
+          "q": "At the end of each sprint, completed features are shown to stakeholders in a:",
+          "options": [
+            "Feasibility study",
+            "Sprint review",
+            "Product backlog",
+            "User story"
+          ],
+          "answer": 1,
+          "explanation": "A sprint review shows completed features to stakeholders for feedback."
+        },
+        {
+          "q": "In Agile, testing is done:",
+          "options": [
+            "In every sprint",
+            "Only at the end of the project",
+            "Before requirements",
+            "Never"
+          ],
+          "answer": 0,
+          "explanation": "Agile phases are repeated in every sprint, so defects are found early."
+        },
+        {
+          "q": "Which is a disadvantage of the Agile model?",
+          "options": [
+            "Late defect detection",
+            "Inflexible to changes",
+            "Long delivery time",
+            "Limited documentation"
+          ],
+          "answer": 3,
+          "explanation": "Agile disadvantages: depends on customer availability, scope creep, hard for large teams, limited documentation."
+        },
+        {
+          "q": "Which model is more suitable for a project whose requirements change often?",
+          "options": [
+            "Waterfall",
+            "Both equally",
+            "Agile",
+            "Neither"
+          ],
+          "answer": 2,
+          "explanation": "Agile is flexible to changing requirements."
+        },
+        {
+          "q": "Building construction has fixed requirements that cannot change once work starts. Which model suits it?",
+          "options": [
+            "Agile",
+            "Waterfall",
+            "Pilot",
+            "Parallel"
+          ],
+          "answer": 1,
+          "explanation": "Waterfall suits projects with clear, fixed requirements."
+        },
+        {
+          "q": "A team develops a web app and releases new features every two weeks after client feedback. Which model is this?",
+          "options": [
+            "Agile",
+            "Waterfall",
+            "Direct",
+            "Phased"
+          ],
+          "answer": 0,
+          "explanation": "Agile: short sprints, continuous customer feedback, early and incremental delivery."
+        },
+        {
+          "q": "In which model does the customer see the product only at the end?",
+          "options": [
+            "Agile",
+            "Both",
+            "Neither",
+            "Waterfall"
+          ],
+          "answer": 3,
+          "explanation": "Waterfall: customer sees the product at the end; Agile: continuous involvement."
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "topic": "Network Topology, Scalability and Reliability",
+      "slos": [
+        "CS-11-A-03"
+      ],
+      "questions": [
+        {
+          "q": "The arrangement of computers and other devices (nodes) in a network is called:",
+          "options": [
+            "Network protocol",
+            "Cloud computing",
+            "Network topology",
+            "Encryption"
+          ],
+          "answer": 2,
+          "explanation": "Network topology defines how nodes are connected to share data and resources."
+        },
+        {
+          "q": "Physical topology refers to:",
+          "options": [
+            "How data moves through the network",
+            "The actual connections (wires, cables)",
+            "The speed of the network",
+            "The software used"
+          ],
+          "answer": 1,
+          "explanation": "Logical topology refers to how data moves through the network."
+        },
+        {
+          "q": "In which topology are all devices connected to one cable running through the network?",
+          "options": [
+            "Bus",
+            "Star",
+            "Ring",
+            "Mesh"
+          ],
+          "answer": 0,
+          "explanation": "Bus topology: devices connected to one cable."
+        },
+        {
+          "q": "Bus topology commonly uses Ethernet with which protocol?",
+          "options": [
+            "HTTP",
+            "FTP",
+            "TCP/IP only",
+            "CSMA/CD"
+          ],
+          "answer": 3,
+          "explanation": "Ethernet manages access to the shared cable with CSMA/CD."
+        },
+        {
+          "q": "In bus topology, if the main cable is damaged:",
+          "options": [
+            "Only one node stops",
+            "Nothing happens",
+            "The entire network is affected",
+            "Data takes another route"
+          ],
+          "answer": 2,
+          "explanation": "Bus disadvantage: a damaged main cable affects the entire network."
+        },
+        {
+          "q": "In which topology is every device linked to a central hub or switch?",
+          "options": [
+            "Bus",
+            "Star",
+            "Ring",
+            "Mesh"
+          ],
+          "answer": 1,
+          "explanation": "Star: every device is linked to a central hub or switch."
+        },
+        {
+          "q": "In a computer lab, all computers are connected in a star topology. Which component connects all the computers?",
+          "options": [
+            "Switch",
+            "Router",
+            "Modem",
+            "Firewall"
+          ],
+          "answer": 0,
+          "explanation": "In a star topology every device is linked to a central hub or switch."
+        },
+        {
+          "q": "In star topology, if the hub or switch fails:",
+          "options": [
+            "Only one node stops",
+            "The ring reverses",
+            "Nothing happens",
+            "The entire network is affected"
+          ],
+          "answer": 3,
+          "explanation": "If one node goes down the rest works; if the hub/switch fails, the whole network fails."
+        },
+        {
+          "q": "In which topology are devices connected in a circular loop?",
+          "options": [
+            "Bus",
+            "Star",
+            "Ring",
+            "Tree"
+          ],
+          "answer": 2,
+          "explanation": "Ring topology: devices connected in a circular loop; data travels in one direction."
+        },
+        {
+          "q": "In ring topology, two rings that allow data to travel in both directions are called:",
+          "options": [
+            "Token bus",
+            "Dual ring",
+            "Mesh ring",
+            "Hybrid ring"
+          ],
+          "answer": 1,
+          "explanation": "A dual ring gives an alternate route."
+        },
+        {
+          "q": "What is the main disadvantage of ring topology?",
+          "options": [
+            "Prone to failure if the ring breaks",
+            "High redundancy",
+            "Uses too many cables",
+            "Needs a central hub"
+          ],
+          "answer": 0,
+          "explanation": "If the ring is broken at any point, the network may stop."
+        },
+        {
+          "q": "In which topology is every node connected to all other nodes?",
+          "options": [
+            "Star",
+            "Bus",
+            "Tree",
+            "Mesh"
+          ],
+          "answer": 3,
+          "explanation": "Mesh: every node is connected to all other nodes."
+        },
+        {
+          "q": "How does mesh topology provide redundancy?",
+          "options": [
+            "It uses one main cable",
+            "It has a central hub",
+            "Data can take an alternative route",
+            "Data moves in one direction"
+          ],
+          "answer": 2,
+          "explanation": "Mesh gives high redundancy and reliability because data takes an alternative route."
+        },
+        {
+          "q": "Which topology can be used for more reliable transmission instead of star topology?",
+          "options": [
+            "Bus",
+            "Mesh",
+            "Ring",
+            "Tree"
+          ],
+          "answer": 1,
+          "explanation": "Mesh is highly reliable because of multiple paths (redundancy)."
+        },
+        {
+          "q": "The main disadvantage of mesh topology is:",
+          "options": [
+            "It is costly and complex to set up",
+            "Low reliability",
+            "One cable failure stops all",
+            "No redundancy"
+          ],
+          "answer": 0,
+          "explanation": "Mesh disadvantages: costly (many links); complex to set up."
+        },
+        {
+          "q": "A topology with multiple hubs arranged in a hierarchy with a root node is:",
+          "options": [
+            "Ring topology",
+            "Bus topology",
+            "Mesh topology",
+            "Tree topology"
+          ],
+          "answer": 3,
+          "explanation": "Tree (hierarchical) topology is like star with multiple hubs in a hierarchy."
+        },
+        {
+          "q": "Which topology combines elements of star, tree, ring and bus topologies?",
+          "options": [
+            "Mesh",
+            "Star",
+            "Hybrid",
+            "Bus"
+          ],
+          "answer": 2,
+          "explanation": "Hybrid topology combines elements of other topologies; flexible and reliable."
+        },
+        {
+          "q": "The ability of a system to handle increasing workloads by adding resources without a drop in performance is:",
+          "options": [
+            "Reliability",
+            "Scalability",
+            "Redundancy",
+            "Availability"
+          ],
+          "answer": 1,
+          "explanation": "Scalability is the ability to handle increasing workloads by adding resources."
+        },
+        {
+          "q": "The ability of a system to consistently deliver its intended functionality and maintain uptime is:",
+          "options": [
+            "Reliability",
+            "Scalability",
+            "Elasticity",
+            "Latency"
+          ],
+          "answer": 0,
+          "explanation": "Reliability: consistently deliver functionality and maintain uptime (high availability)."
+        },
+        {
+          "q": "Which topology is the least scalable due to signal degradation?",
+          "options": [
+            "Mesh",
+            "Hybrid",
+            "Star",
+            "Bus"
+          ],
+          "answer": 3,
+          "explanation": "Bus is not highly scalable (signal degradation)."
+        },
+        {
+          "q": "A system administrator monitors how a network behaves when thousands of users access it simultaneously. Which testing is this?",
+          "options": [
+            "Security testing",
+            "Functional testing",
+            "Load testing",
+            "Unit testing"
+          ],
+          "answer": 2,
+          "explanation": "Load testing tests scalability under heavy traffic."
+        },
+        {
+          "q": "Testing a network beyond its capacity is called:",
+          "options": [
+            "Load testing",
+            "Stress testing",
+            "Benchmarking",
+            "Unit testing"
+          ],
+          "answer": 1,
+          "explanation": "Stress testing: beyond capacity; load testing: heavy traffic."
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "topic": "Cloud Computing and Scalability",
+      "slos": [
+        "CS-11-A-03"
+      ],
+      "questions": [
+        {
+          "q": "Providing servers, storage, databases and software over the internet instead of owning physical hardware is called:",
+          "options": [
+            "Cloud computing",
+            "Network topology",
+            "Encryption",
+            "Firewall"
+          ],
+          "answer": 0,
+          "explanation": "Cloud computing provides computing resources and services over the internet."
+        },
+        {
+          "q": "Paying only for the resources used is the cloud characteristic called:",
+          "options": [
+            "Resource pooling",
+            "Broad network access",
+            "Rapid elasticity",
+            "Measured service"
+          ],
+          "answer": 3,
+          "explanation": "Measured service means pay for use."
+        },
+        {
+          "q": "Quickly increasing or decreasing resources according to demand is called:",
+          "options": [
+            "Measured service",
+            "Resource pooling",
+            "Rapid elasticity",
+            "On-demand self-service"
+          ],
+          "answer": 2,
+          "explanation": "Rapid elasticity is a characteristic of cloud computing."
+        },
+        {
+          "q": "Which cloud service model provides virtual machines, storage and networks?",
+          "options": [
+            "PaaS",
+            "IaaS",
+            "SaaS",
+            "DaaS"
+          ],
+          "answer": 1,
+          "explanation": "IaaS: virtual machines, storage, networks."
+        },
+        {
+          "q": "Which cloud service model provides a platform and tools for software development?",
+          "options": [
+            "PaaS",
+            "IaaS",
+            "SaaS",
+            "Private cloud"
+          ],
+          "answer": 0,
+          "explanation": "PaaS: platform and tools for development."
+        },
+        {
+          "q": "Which of the following is an example of Software as a Service (SaaS)?",
+          "options": [
+            "Virtual machine on AWS",
+            "Microsoft Word installed locally",
+            "Load balancer for servers",
+            "Gmail service"
+          ],
+          "answer": 3,
+          "explanation": "SaaS provides software over the internet on subscription."
+        },
+        {
+          "q": "A cloud used by a single organization is called:",
+          "options": [
+            "Public cloud",
+            "Community cloud",
+            "Private cloud",
+            "Hybrid cloud"
+          ],
+          "answer": 2,
+          "explanation": "Private cloud: single organization."
+        },
+        {
+          "q": "Which cloud deployment model offers the highest level of data security?",
+          "options": [
+            "Public cloud",
+            "Private cloud",
+            "Community cloud",
+            "Hybrid cloud"
+          ],
+          "answer": 1,
+          "explanation": "A private cloud is used by a single organization only."
+        },
+        {
+          "q": "A cloud shared by organizations with common interests is a:",
+          "options": [
+            "Community cloud",
+            "Public cloud",
+            "Private cloud",
+            "Hybrid cloud"
+          ],
+          "answer": 0,
+          "explanation": "Community cloud: shared by organizations with common interests."
+        },
+        {
+          "q": "A combination of public and private cloud is called:",
+          "options": [
+            "Community cloud",
+            "Mesh cloud",
+            "Personal cloud",
+            "Hybrid cloud"
+          ],
+          "answer": 3,
+          "explanation": "Hybrid: public + private."
+        },
+        {
+          "q": "Which of the following is a cloud service provider?",
+          "options": [
+            "CSMA/CD",
+            "UML",
+            "Microsoft Azure",
+            "ASCII"
+          ],
+          "answer": 2,
+          "explanation": "Examples: AWS, Microsoft Azure, Google Cloud Platform, IBM Cloud."
+        },
+        {
+          "q": "Increasing the number of servers (instances) and distributing the workload among them is:",
+          "options": [
+            "Vertical scalability (scaling up)",
+            "Horizontal scalability (scaling out)",
+            "Load testing",
+            "Redundancy"
+          ],
+          "answer": 1,
+          "explanation": "Horizontal scalability: scaling out."
+        },
+        {
+          "q": "Adding more RAM and CPU to a single server is:",
+          "options": [
+            "Vertical scalability (scaling up)",
+            "Horizontal scalability",
+            "Load balancing",
+            "Replication"
+          ],
+          "answer": 0,
+          "explanation": "Vertical scalability: increasing the capacity of a single server."
+        },
+        {
+          "q": "A cloud system automatically adds more servers when user demand increases. This feature demonstrates:",
+          "options": [
+            "Vertical scaling",
+            "Resource pooling",
+            "Reliability",
+            "Horizontal scaling"
+          ],
+          "answer": 3,
+          "explanation": "Adding servers = scaling out (horizontal scaling)."
+        },
+        {
+          "q": "Which scalability has a physical limit because only one server is upgraded?",
+          "options": [
+            "Horizontal",
+            "Both",
+            "Vertical",
+            "Neither"
+          ],
+          "answer": 2,
+          "explanation": "Vertical scalability is simple but has a physical limit on one server."
+        },
+        {
+          "q": "Which technique is used in horizontal scaling to distribute traffic among servers?",
+          "options": [
+            "Encryption",
+            "Load balancing",
+            "Debugging",
+            "Phishing"
+          ],
+          "answer": 1,
+          "explanation": "Horizontal scaling uses load balancing, replication, caching and micro services."
+        },
+        {
+          "q": "Reliability in cloud computing is achieved by:",
+          "options": [
+            "Redundancy, fault tolerance, disaster recovery and failover",
+            "Adding RAM only",
+            "Removing backups",
+            "Using one server"
+          ],
+          "answer": 0,
+          "explanation": "Reliability is achieved by redundancy, fault tolerance, disaster recovery and failover."
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "topic": "Cybersecurity Threats and Protection",
+      "slos": [
+        "CS-11-A-04"
+      ],
+      "questions": [
+        {
+          "q": "What is the main goal of cybersecurity?",
+          "options": [
+            "Detect and remove viruses only",
+            "Monitor employee internet usage",
+            "Recover lost data after failure",
+            "Protect systems and data from cyberattacks"
+          ],
+          "answer": 3,
+          "explanation": "Cybersecurity is the protection of internet-connected systems and data from malicious attacks."
+        },
+        {
+          "q": "Harmful acts to gain unauthorized access, damage, disrupt or steal information are called:",
+          "options": [
+            "Firewalls",
+            "Updates",
+            "Cybersecurity threats",
+            "Backups"
+          ],
+          "answer": 2,
+          "explanation": "Threat: harmful acts by individuals or groups to gain unauthorized access, damage, disrupt or steal."
+        },
+        {
+          "q": "Software designed to harm computer systems, steal data or gain unauthorized access is:",
+          "options": [
+            "Firewall",
+            "Malware",
+            "Antivirus",
+            "Firmware"
+          ],
+          "answer": 1,
+          "explanation": "Malware, e.g. viruses, worms, trojans, ransomware, spyware."
+        },
+        {
+          "q": "Which type of malware spreads automatically across networks without needing user interaction?",
+          "options": [
+            "Worm",
+            "Virus",
+            "Trojan",
+            "Ransomware"
+          ],
+          "answer": 0,
+          "explanation": "A worm self-replicates over networks."
+        },
+        {
+          "q": "Which malware looks legitimate but hides malicious functions?",
+          "options": [
+            "Worm",
+            "Spyware",
+            "Virus",
+            "Trojan"
+          ],
+          "answer": 3,
+          "explanation": "A trojan looks legitimate but hides malicious functions."
+        },
+        {
+          "q": "Which malware secretly collects user information?",
+          "options": [
+            "Worm",
+            "Trojan",
+            "Spyware",
+            "Ransomware"
+          ],
+          "answer": 2,
+          "explanation": "Spyware collects user information secretly."
+        },
+        {
+          "q": "Which malware encrypts the victim's data and demands money for the decryption key?",
+          "options": [
+            "Spyware",
+            "Ransomware",
+            "Worm",
+            "Phishing"
+          ],
+          "answer": 1,
+          "explanation": "Ransomware encrypts the victim's data and demands a ransom."
+        },
+        {
+          "q": "A user receives an email that looks like it is from her bank, asking for her password. This is:",
+          "options": [
+            "Phishing",
+            "DoS attack",
+            "Ransomware",
+            "Insider threat"
+          ],
+          "answer": 0,
+          "explanation": "Phishing: cybercriminals impersonate trusted entities to steal passwords or card details."
+        },
+        {
+          "q": "Phishing that targets specific people is called:",
+          "options": [
+            "Email phishing",
+            "DDoS",
+            "Spyware",
+            "Spear phishing"
+          ],
+          "answer": 3,
+          "explanation": "Spear phishing targets specific people; email phishing uses fake emails."
+        },
+        {
+          "q": "Attacks that overwhelm a system with excessive traffic, making it inaccessible to legitimate users, are:",
+          "options": [
+            "Phishing attacks",
+            "Insider threats",
+            "DoS/DDoS attacks",
+            "Trojans"
+          ],
+          "answer": 2,
+          "explanation": "DoS/DDoS make a system inaccessible to legitimate users."
+        },
+        {
+          "q": "Thousands of infected devices flood a website with traffic at the same time. This is a:",
+          "options": [
+            "DoS attack by a single attacker",
+            "DDoS attack",
+            "Phishing attack",
+            "Spyware attack"
+          ],
+          "answer": 1,
+          "explanation": "DDoS: multiple compromised devices flood the target together."
+        },
+        {
+          "q": "An employee misuses his access to leak company data. This is:",
+          "options": [
+            "Insider threat",
+            "Phishing",
+            "DDoS",
+            "Worm"
+          ],
+          "answer": 0,
+          "explanation": "Insider threat: people within an organization misuse their access."
+        },
+        {
+          "q": "Which of the following is the strongest password?",
+          "options": [
+            "password123",
+            "ali2008",
+            "12345678",
+            "P@ssw0rd$Secur3!"
+          ],
+          "answer": 3,
+          "explanation": "Strong: at least 12 characters with uppercase, lowercase, numbers and special characters."
+        },
+        {
+          "q": "A strong password should have at least:",
+          "options": [
+            "4 characters",
+            "6 characters",
+            "12 characters",
+            "8 digits only"
+          ],
+          "answer": 2,
+          "explanation": "At least 12 characters; mix of uppercase, lowercase, numbers and special characters."
+        },
+        {
+          "q": "Why are software updates important for security?",
+          "options": [
+            "They slow down malware",
+            "They patch known vulnerabilities",
+            "They delete user data",
+            "They remove the need for passwords"
+          ],
+          "answer": 1,
+          "explanation": "Updates patch known vulnerabilities and add new security features."
+        },
+        {
+          "q": "What does 2FA require for user access?",
+          "options": [
+            "Two different authentication methods",
+            "Two different passwords",
+            "Two different encryption keys",
+            "Two different user accounts"
+          ],
+          "answer": 0,
+          "explanation": "2FA requires something the user knows (password) and something the user has (OTP on mobile)."
+        },
+        {
+          "q": "In online banking, an OTP sent to the mobile after entering the password is an example of:",
+          "options": [
+            "Encryption",
+            "Firewall",
+            "Phishing",
+            "Two-Factor Authentication"
+          ],
+          "answer": 3,
+          "explanation": "Even if the password is stolen, the account cannot be opened without the second factor."
+        },
+        {
+          "q": "Which of the following prevents unauthorized access to a network?",
+          "options": [
+            "Worm",
+            "Virus",
+            "Firewall",
+            "Spyware"
+          ],
+          "answer": 2,
+          "explanation": "A firewall monitors and controls incoming and outgoing traffic and blocks malicious traffic."
+        },
+        {
+          "q": "A firewall sits between:",
+          "options": [
+            "Two hard disks",
+            "A trusted and an untrusted network",
+            "The CPU and RAM",
+            "Two users of one computer"
+          ],
+          "answer": 1,
+          "explanation": "It blocks malicious traffic between a trusted and an untrusted network."
+        },
+        {
+          "q": "Which software detects and removes malware?",
+          "options": [
+            "Antivirus",
+            "Firewall",
+            "Spyware",
+            "Compiler"
+          ],
+          "answer": 0,
+          "explanation": "Antivirus detects and removes malware."
+        },
+        {
+          "q": "Using strong passwords, 2FA, updates, firewall, antivirus, encryption and backups together is called:",
+          "options": [
+            "Single point of failure",
+            "Scaling up",
+            "Spear phishing",
+            "Layers of defense"
+          ],
+          "answer": 3,
+          "explanation": "These methods are used together as layers of defense."
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "topic": "Encryption and Cryptography",
+      "slos": [
+        "CS-11-A-04"
+      ],
+      "questions": [
+        {
+          "q": "Converting plaintext into unreadable cipher text using an algorithm and a key is called:",
+          "options": [
+            "Decryption",
+            "Compression",
+            "Encryption",
+            "Debugging"
+          ],
+          "answer": 2,
+          "explanation": "Only a person with the decryption key can read the cipher text."
+        },
+        {
+          "q": "The original readable data before encryption is called:",
+          "options": [
+            "Cipher text",
+            "Plaintext",
+            "Key",
+            "Algorithm"
+          ],
+          "answer": 1,
+          "explanation": "Plaintext + encryption algorithm + key -> cipher text."
+        },
+        {
+          "q": "Encrypted, unreadable data is called:",
+          "options": [
+            "Cipher text",
+            "Plaintext",
+            "Source code",
+            "Binary code"
+          ],
+          "answer": 0,
+          "explanation": "Encryption converts plaintext into cipher text."
+        },
+        {
+          "q": "If a company encrypts its database, what happens to the stored data?",
+          "options": [
+            "It becomes publicly accessible",
+            "It is stored faster",
+            "It becomes read-only",
+            "It becomes unreadable without a key"
+          ],
+          "answer": 3,
+          "explanation": "Only a person with the decryption key can read encrypted data."
+        },
+        {
+          "q": "The science of securing information by transforming it into an unreadable format using mathematical algorithms is:",
+          "options": [
+            "Topology",
+            "Debugging",
+            "Cryptography",
+            "Phishing"
+          ],
+          "answer": 2,
+          "explanation": "Cryptography studies the methods; encryption is the process."
+        },
+        {
+          "q": "In asymmetric encryption, the public key is used to:",
+          "options": [
+            "Decrypt",
+            "Encrypt",
+            "Delete data",
+            "Compress data"
+          ],
+          "answer": 1,
+          "explanation": "The public key encrypts and the private key decrypts."
+        },
+        {
+          "q": "In asymmetric encryption, data is decrypted with the:",
+          "options": [
+            "Private key",
+            "Public key",
+            "Shared secret key",
+            "Password"
+          ],
+          "answer": 0,
+          "explanation": "The public key encrypts and the private key decrypts."
+        },
+        {
+          "q": "Which encryption is faster and suitable for large data?",
+          "options": [
+            "Asymmetric",
+            "Both equally",
+            "Neither",
+            "Symmetric"
+          ],
+          "answer": 3,
+          "explanation": "Symmetric: fast and suitable for large data."
+        },
+        {
+          "q": "The main disadvantage of symmetric encryption is:",
+          "options": [
+            "It is very slow",
+            "It needs two keys",
+            "Key distribution is difficult",
+            "It cannot encrypt large data"
+          ],
+          "answer": 2,
+          "explanation": "The secret key must be shared securely; if compromised, all data is at risk."
+        },
+        {
+          "q": "Two users who have never met want to exchange messages securely without sharing a secret key in advance. Which method should they use?",
+          "options": [
+            "Symmetric encryption",
+            "Asymmetric encryption",
+            "Caesar cipher",
+            "No encryption"
+          ],
+          "answer": 1,
+          "explanation": "Asymmetric encryption is secure over insecure channels without sharing a secret key."
+        },
+        {
+          "q": "Non-repudiation (the sender cannot deny sending) is an advantage of:",
+          "options": [
+            "Asymmetric encryption",
+            "Symmetric encryption",
+            "Firewall",
+            "Load balancing"
+          ],
+          "answer": 0,
+          "explanation": "Asymmetric advantages: easy key distribution, non-repudiation, secure with untrusted parties."
+        },
+        {
+          "q": "Digital signatures use:",
+          "options": [
+            "Symmetric encryption",
+            "K-Maps",
+            "CSMA/CD",
+            "Asymmetric encryption"
+          ],
+          "answer": 3,
+          "explanation": "Asymmetric encryption is used for digital signatures and secure communication."
+        },
+        {
+          "q": "Full disk encryption, where speed is critical, usually uses:",
+          "options": [
+            "Asymmetric encryption",
+            "Phishing",
+            "Symmetric encryption",
+            "Spyware"
+          ],
+          "answer": 2,
+          "explanation": "Symmetric encryption is used where speed is critical (disk encryption)."
+        },
+        {
+          "q": "Which encryption needs longer keys and more complex mathematical operations?",
+          "options": [
+            "Symmetric",
+            "Asymmetric",
+            "Both equally",
+            "Neither"
+          ],
+          "answer": 1,
+          "explanation": "Asymmetric: slower, longer keys, more complex."
+        },
+        {
+          "q": "Why does encryption protect data during transmission?",
+          "options": [
+            "Stolen data cannot be read without the key",
+            "It makes the network faster",
+            "It blocks all traffic",
+            "It removes viruses"
+          ],
+          "answer": 0,
+          "explanation": "Even if data is stolen during transmission, it cannot be read."
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "topic": "Exercise MCQs (Book)",
+      "slos": [
+        "CS-11-A-01",
+        "CS-11-A-02",
+        "CS-11-A-03",
+        "CS-11-A-04"
+      ],
+      "questions": [
+        {
+          "q": "What are the two fundamental digits used in binary code?",
+          "options": [
+            "0 and 2",
+            "1 and 3",
+            "0 and 1",
+            "A and B"
+          ],
+          "answer": 2,
+          "explanation": "A binary digit, 0 or 1, is referred to as a bit."
+        },
+        {
+          "q": "How many bits does the ASCII code use to represent a character?",
+          "options": [
+            "8 bits",
+            "16 bits",
+            "32 bits",
+            "64 bits"
+          ],
+          "answer": 0,
+          "explanation": "ASCII uses 7 or 8 bits to represent a character; of the given options, 8 bits."
+        },
+        {
+          "q": "In a digital computer, what do logic levels \"0\" and \"1\" represent in terms of voltage?",
+          "options": [
+            "0 V for \"0\" and 5 V for \"1\"",
+            "0 V for \"1\" and 5 V for \"0\"",
+            "0 V for both \"0\" and \"1\"",
+            "5 V for both \"0\" and \"1\""
+          ],
+          "answer": 0,
+          "explanation": "0 V = logic 0 (LOW) and +5 V = logic 1 (HIGH)."
+        },
+        {
+          "q": "Which of the following logic gates produces a HIGH (1) output only when all of its inputs are HIGH (1)?",
+          "options": [
+            "AND gate",
+            "OR gate",
+            "NOT gate",
+            "XOR gate"
+          ],
+          "answer": 0,
+          "explanation": "AND: output is 1 only when all inputs are 1."
+        },
+        {
+          "q": "Which principle in Boolean algebra involves interchanging AND and OR operators while complementing variables?",
+          "options": [
+            "Absorption Law",
+            "Identity Law",
+            "Principle of Duality",
+            "Distributive Law"
+          ],
+          "answer": 2,
+          "explanation": "The dual is obtained by interchanging AND (.) and OR (+) and interchanging 0 and 1."
+        },
+        {
+          "q": "Which principle of Boolean algebra allows interchanging the AND and OR operators while negating the variables?",
+          "options": [
+            "Complement principle",
+            "Dual principle",
+            "Inversion principle",
+            "Identity principle"
+          ],
+          "answer": 1,
+          "explanation": "This is the principle of duality."
+        },
+        {
+          "q": "Which phase of SDLC involves assessing whether the proposed software/system is feasible in terms of resources and budget?",
+          "options": [
+            "Design Phase",
+            "Analysis Phase",
+            "Feasibility Study Phase",
+            "Coding Phase"
+          ],
+          "answer": 2,
+          "explanation": "Feasibility study checks technical, economic, legal and operational feasibility."
+        },
+        {
+          "q": "Which phase of SDLC focuses on understanding user expectations and identifying software requirements?",
+          "options": [
+            "Maintenance/Support Phase",
+            "Deployment/Implementation Phase",
+            "Requirement Engineering Phase",
+            "Testing/Verification Phase"
+          ],
+          "answer": 2,
+          "explanation": "Requirement engineering: gathering, analyzing, documenting and managing requirements."
+        },
+        {
+          "q": "Which Agile model phase involves evaluating the software to identify and fix defects?",
+          "options": [
+            "Design",
+            "Testing",
+            "Deployment",
+            "Requirements Gathering"
+          ],
+          "answer": 1,
+          "explanation": "Testing detects errors (bugs); removing them is debugging."
+        },
+        {
+          "q": "Which software development model is characterized by iterative development and frequent updates throughout the project's lifecycle?",
+          "options": [
+            "Waterfall Model",
+            "Agile Model",
+            "Feasibility Model",
+            "Design Model"
+          ],
+          "answer": 1,
+          "explanation": "Agile is an iterative and incremental model with short sprints."
+        },
+        {
+          "q": "Which type of topology is known for its high redundancy and reliability?",
+          "options": [
+            "Bus Topology",
+            "Star Topology",
+            "Mesh Topology",
+            "Ring Topology"
+          ],
+          "answer": 2,
+          "explanation": "Mesh: every node connected to all others; data takes an alternative route."
+        },
+        {
+          "q": "What is the main disadvantage of Ring Topology?",
+          "options": [
+            "Limited bandwidth",
+            "High cost",
+            "Complex installation",
+            "Prone to failure"
+          ],
+          "answer": 3,
+          "explanation": "If the ring is broken at any point, the network may stop."
+        },
+        {
+          "q": "What type of topology combines elements from multiple topologies to create a more efficient network?",
+          "options": [
+            "Star Topology",
+            "Bus Topology",
+            "Mesh Topology",
+            "Hybrid Topology"
+          ],
+          "answer": 3,
+          "explanation": "Hybrid topology combines elements of star, tree, ring and bus."
+        },
+        {
+          "q": "What type of scalability involves adding more identical virtual machines or instances in cloud computing?",
+          "options": [
+            "Horizontal Scalability",
+            "Vertical Scalability",
+            "Linear Scalability",
+            "Elastic Scalability"
+          ],
+          "answer": 0,
+          "explanation": "Scaling out: increasing the number of servers (instances)."
+        },
+        {
+          "q": "Which of the following is NOT a common type of malware?",
+          "options": [
+            "Viruses",
+            "Worms",
+            "Spyware",
+            "Firewall"
+          ],
+          "answer": 3,
+          "explanation": "A firewall is a protection method, not malware."
+        },
+        {
+          "q": "What is the main advantage of asymmetric encryption over symmetric encryption?",
+          "options": [
+            "Faster encryption and decryption",
+            "Simplified key distribution",
+            "Non-repudiation",
+            "Lower computational complexity"
+          ],
+          "answer": 1,
+          "explanation": "No need to share a secret key (secure over insecure channels)."
+        },
+        {
+          "q": "What type of attack involves cybercriminals impersonating trusted entities to deceive users into revealing sensitive information?",
+          "options": [
+            "Malware attack",
+            "Denial of Service attack",
+            "Phishing attack",
+            "Insider threat"
+          ],
+          "answer": 2,
+          "explanation": "Phishing: impersonating trusted entities to steal sensitive information."
+        },
+        {
+          "q": "What type of encryption uses a single, secret key for both encryption and decryption?",
+          "options": [
+            "Asymmetric encryption",
+            "Public-key encryption",
+            "Symmetric encryption",
+            "Triple DES encryption"
+          ],
+          "answer": 2,
+          "explanation": "Symmetric encryption uses a single secret key."
+        }
+      ]
+    }
+  ]
+}

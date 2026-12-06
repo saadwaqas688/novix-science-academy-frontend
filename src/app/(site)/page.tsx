@@ -87,7 +87,7 @@ export default function HomePage() {
         <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
           {subjects.isLoading
             ? Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="aspect-[3/4]" />)
-            : subjects.data?.map((s) => <BookCard key={s.slug} s={s} cls={cls} locked={!user} />)}
+            : subjects.data?.filter((s) => s.chapterCount > 0 || cls === '9' || cls === '10').map((s) => <BookCard key={s.slug} s={s} cls={cls} locked={!user} />)}
         </div>
       </section>
 
