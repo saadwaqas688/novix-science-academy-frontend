@@ -196,9 +196,15 @@
     },
     {
       "url": "/notes/class-12/math/ch-2-ex-2.6.pdf",
-      "sizeBytes": 57704,
+      "sizeBytes": 79305,
       "part": "ex-2.6",
       "title": "Exercise 2.6"
+    },
+    {
+      "url": "/notes/class-12/math/ch-2-ex-2.7.pdf",
+      "sizeBytes": 95811,
+      "part": "ex-2.7",
+      "title": "Exercise 2.7"
     }
   ],
   "12/math/3": [
@@ -370,15 +376,39 @@
   "9/math/6": [
     {
       "url": "/notes/class-9/math/ch-6-ex-6.1.pdf",
-      "sizeBytes": 37755,
+      "sizeBytes": 61785,
       "part": "ex-6.1",
       "title": "Exercise 6.1"
     },
     {
       "url": "/notes/class-9/math/ch-6-ex-6.2.pdf",
-      "sizeBytes": 45063,
+      "sizeBytes": 74576,
       "part": "ex-6.2",
       "title": "Exercise 6.2"
+    },
+    {
+      "url": "/notes/class-9/math/ch-6-ex-6.3.pdf",
+      "sizeBytes": 81766,
+      "part": "ex-6.3",
+      "title": "Exercise 6.3"
+    },
+    {
+      "url": "/notes/class-9/math/ch-6-ex-6.4.pdf",
+      "sizeBytes": 80250,
+      "part": "ex-6.4",
+      "title": "Exercise 6.4"
+    },
+    {
+      "url": "/notes/class-9/math/ch-6-ex-6.5.pdf",
+      "sizeBytes": 68026,
+      "part": "ex-6.5",
+      "title": "Exercise 6.5"
+    },
+    {
+      "url": "/notes/class-9/math/ch-6-ex-6.6.pdf",
+      "sizeBytes": 57205,
+      "part": "ex-6.6",
+      "title": "Exercise 6.6"
     }
   ],
   "9/math/7": [
