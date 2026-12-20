@@ -1,6 +1,7 @@
 import manifest from './notes-manifest.json';
 import chapterManifest from './chapter-notes-manifest.json';
 import studentManifest from './student-notes-manifest.json';
+import numericalsManifest from './numericals-manifest.json';
 
 export type StaticNote = { fileUrl: string; fileName: string; sizeBytes: number; title: string };
 
@@ -29,4 +30,9 @@ export function staticChapterNotes(subjectSlug: string, classLevel: string, chap
 /** Version 2 notes for average students: public/student-notes/class-<n>/<subject>/ch-<n>.pdf */
 export function staticStudentNotes(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
   return staticNotes(subjectSlug, classLevel, chapterNumber, studentManifest as Manifest, 'student-notes');
+}
+
+/** Numerical problems with step by step solutions: public/numericals/class-<n>/<subject>/ch-<n>.pdf */
+export function staticNumericals(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
+  return staticNotes(subjectSlug, classLevel, chapterNumber, numericalsManifest as Manifest, 'numericals');
 }

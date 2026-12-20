@@ -36,9 +36,11 @@ fs.writeFileSync(path.resolve('src/lib/notes-manifest.json'), JSON.stringify(not
 // Extra notes tabs (same folder layout as public/notes):
 //   public/chapter-notes/...  -> src/lib/chapter-notes-manifest.json  (topic-wise SLO / concept based notes)
 //   public/student-notes/...  -> src/lib/student-notes-manifest.json  (version 2 for average students)
+//   public/numericals/...     -> src/lib/numericals-manifest.json     (numerical problems, single page version)
 for (const [dir, out, defaultTitle] of [
   ['chapter-notes', 'chapter-notes-manifest.json', 'Chapter notes (SLO & concept based)'],
   ['student-notes', 'student-notes-manifest.json', 'Student notes (Version 2 – for average students)'],
+  ['numericals', 'numericals-manifest.json', 'Numerical problems (step by step solutions)'],
 ]) {
   const extra = {};
   walk(path.resolve('public', dir), 'pdf', (f) => {
