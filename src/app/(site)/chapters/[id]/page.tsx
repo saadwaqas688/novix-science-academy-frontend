@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { BookOpen, Check, GraduationCap, ChevronLeft, ChevronRight, Clock, Download, Eye, FileText, Highlighter, ListChecks, Play, Target, Video } from 'lucide-react';
+import { BookOpen, Check, GraduationCap, ChevronLeft, ChevronRight, Clock, Download, Eye, FileText, ListChecks, Play, Target, Video } from 'lucide-react';
 import { api } from '@/lib/api';
 import type { ChapterPage } from '@/lib/types';
 import { subjectCover } from '@/lib/subjects';
@@ -150,8 +150,8 @@ function PdfList({ items, back }: { items: StaticNote[]; back: string }) {
           </div>
           <div className="flex w-full gap-2 sm:w-auto">
             {inApp(notes)
-              ? <Button asChild variant="secondary" size="sm" className="flex-1 sm:flex-none"><Link href={readerHref(notes)}><Highlighter /> Read &amp; highlight</Link></Button>
-              : <Button asChild variant="secondary" size="sm" className="flex-1 sm:flex-none"><a href={notes.fileUrl} target="_blank" rel="noopener" onClick={(e) => openOutside(e, notes.fileUrl)}><Eye /> Read</a></Button>}
+              ? <Button asChild variant="secondary" size="sm" className="flex-1 sm:flex-none"><Link href={readerHref(notes)}><Eye /> View</Link></Button>
+              : <Button asChild variant="secondary" size="sm" className="flex-1 sm:flex-none"><a href={notes.fileUrl} target="_blank" rel="noopener" onClick={(e) => openOutside(e, notes.fileUrl)}><Eye /> View</a></Button>}
             <Button asChild variant="outline" size="sm" className="flex-1 sm:flex-none"><a href={notes.fileUrl} download={notes.fileName} onClick={(e) => openOutside(e, notes.fileUrl)}><Download /> Download</a></Button>
           </div>
         </div>

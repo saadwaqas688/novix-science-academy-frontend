@@ -9,7 +9,7 @@ import { PdfReader } from '@/components/pdf-reader';
 import { Button } from '@/components/ui/button';
 import { openOutside } from '@/lib/native';
 
-/** In-app notes reader: /read?f=/chapter-notes/class-9/computer/ch-1.pdf&t=Title&back=/chapters/12 */
+/** In-app notes viewer (view only): /read?f=/chapter-notes/class-9/computer/ch-1.pdf&t=Title&back=/chapters/12 */
 export default function ReadRoute() {
   return <AuthGate><Suspense fallback={<PageLoader />}><Reader /></Suspense></AuthGate>;
 }
