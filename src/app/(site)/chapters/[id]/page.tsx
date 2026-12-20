@@ -64,7 +64,7 @@ function Chapter() {
 
       <Tabs defaultValue={defaultTab}>
         <TabsList className="sticky top-16 z-20 -mx-4 bg-background/90 px-4 backdrop-blur-xl sm:top-[68px] sm:mx-0 sm:px-0">
-          <TabsTrigger value="notes"><FileText /> Notes</TabsTrigger>
+          <TabsTrigger value="notes"><FileText /> Exercise Notes</TabsTrigger>
           <TabsTrigger value="chapter-notes"><BookOpen /> Chapter Notes</TabsTrigger>
           <TabsTrigger value="student"><GraduationCap /> Student</TabsTrigger>
           <TabsTrigger value="videos"><Video /> Videos <Count n={videos.length} /></TabsTrigger>
