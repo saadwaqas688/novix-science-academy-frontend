@@ -2,6 +2,7 @@ import manifest from './notes-manifest.json';
 import chapterManifest from './chapter-notes-manifest.json';
 import studentManifest from './student-notes-manifest.json';
 import numericalsManifest from './numericals-manifest.json';
+import srqManifest from './srq-manifest.json';
 
 export type StaticNote = { fileUrl: string; fileName: string; sizeBytes: number; title: string };
 
@@ -35,4 +36,9 @@ export function staticStudentNotes(subjectSlug: string, classLevel: string, chap
 /** Numerical problems with step by step solutions: public/numericals/class-<n>/<subject>/ch-<n>.pdf */
 export function staticNumericals(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
   return staticNotes(subjectSlug, classLevel, chapterNumber, numericalsManifest as Manifest, 'numericals');
+}
+
+/** Exercise short response questions (long and short answers): public/srq/class-<n>/<subject>/ch-<n>.pdf */
+export function staticSrq(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
+  return staticNotes(subjectSlug, classLevel, chapterNumber, srqManifest as Manifest, 'srq');
 }
