@@ -66,7 +66,7 @@
   "9/physics/2": [
     {
       "url": "/chapter-notes/class-9/physics/ch-2.pdf",
-      "sizeBytes": 64559,
+      "sizeBytes": 98134,
       "part": "",
       "title": "Chapter notes (SLO & concept based)"
     }
@@ -74,7 +74,7 @@
   "9/physics/3": [
     {
       "url": "/chapter-notes/class-9/physics/ch-3.pdf",
-      "sizeBytes": 382216,
+      "sizeBytes": 135798,
       "part": "",
       "title": "Chapter notes (SLO & concept based)"
     }
@@ -82,7 +82,7 @@
   "9/physics/4": [
     {
       "url": "/chapter-notes/class-9/physics/ch-4.pdf",
-      "sizeBytes": 564871,
+      "sizeBytes": 122194,
       "part": "",
       "title": "Chapter notes (SLO & concept based)"
     }
@@ -90,7 +90,39 @@
   "9/physics/5": [
     {
       "url": "/chapter-notes/class-9/physics/ch-5.pdf",
-      "sizeBytes": 396292,
+      "sizeBytes": 139747,
+      "part": "",
+      "title": "Chapter notes (SLO & concept based)"
+    }
+  ],
+  "9/physics/6": [
+    {
+      "url": "/chapter-notes/class-9/physics/ch-6.pdf",
+      "sizeBytes": 125491,
+      "part": "",
+      "title": "Chapter notes (SLO & concept based)"
+    }
+  ],
+  "9/physics/7": [
+    {
+      "url": "/chapter-notes/class-9/physics/ch-7.pdf",
+      "sizeBytes": 116043,
+      "part": "",
+      "title": "Chapter notes (SLO & concept based)"
+    }
+  ],
+  "9/physics/8": [
+    {
+      "url": "/chapter-notes/class-9/physics/ch-8.pdf",
+      "sizeBytes": 112892,
+      "part": "",
+      "title": "Chapter notes (SLO & concept based)"
+    }
+  ],
+  "9/physics/9": [
+    {
+      "url": "/chapter-notes/class-9/physics/ch-9.pdf",
+      "sizeBytes": 80144,
       "part": "",
       "title": "Chapter notes (SLO & concept based)"
     }

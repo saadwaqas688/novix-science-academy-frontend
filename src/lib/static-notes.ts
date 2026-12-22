@@ -4,6 +4,7 @@ import studentManifest from './student-notes-manifest.json';
 import numericalsManifest from './numericals-manifest.json';
 import srqManifest from './srq-manifest.json';
 import onlyExerciseManifest from './only-exercise-manifest.json';
+import shortNotesManifest from './short-notes-manifest.json';
 
 export type StaticNote = { fileUrl: string; fileName: string; sizeBytes: number; title: string };
 
@@ -47,4 +48,9 @@ export function staticSrq(subjectSlug: string, classLevel: string, chapterNumber
 /** Only exercise: short response questions (short answers) + numericals, public/only-exercise/class-<n>/<subject>/ch-<n>.pdf */
 export function staticOnlyExercise(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
   return staticNotes(subjectSlug, classLevel, chapterNumber, onlyExerciseManifest as Manifest, 'only-exercise');
+}
+
+/** Short chapter notes (Q&A boxes + exam focus summaries): public/short-notes/class-<n>/<subject>/ch-<n>.pdf */
+export function staticShortNotes(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
+  return staticNotes(subjectSlug, classLevel, chapterNumber, shortNotesManifest as Manifest, 'short-notes');
 }

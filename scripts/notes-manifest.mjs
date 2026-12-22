@@ -39,12 +39,14 @@ fs.writeFileSync(path.resolve('src/lib/notes-manifest.json'), JSON.stringify(not
 //   public/numericals/...     -> src/lib/numericals-manifest.json     (numerical problems, single page version)
 //   public/srq/...            -> src/lib/srq-manifest.json            (exercise short response questions)
 //   public/only-exercise/...  -> src/lib/only-exercise-manifest.json  (exercise SRQs with short answers + numericals)
+//   public/short-notes/...    -> src/lib/short-notes-manifest.json    (chapter Q&A boxes + exam focus summaries)
 for (const [dir, out, defaultTitle] of [
   ['chapter-notes', 'chapter-notes-manifest.json', 'Chapter notes (SLO & concept based)'],
   ['student-notes', 'student-notes-manifest.json', 'Student notes (Version 2 – for average students)'],
   ['numericals', 'numericals-manifest.json', 'Numerical problems (step by step solutions)'],
   ['srq', 'srq-manifest.json', 'Short response questions (long and short answers)'],
   ['only-exercise', 'only-exercise-manifest.json', 'Only exercise (short questions + numericals)'],
+  ['short-notes', 'short-notes-manifest.json', 'Short chapter notes (Q&A boxes + exam focus)'],
 ]) {
   const extra = {};
   walk(path.resolve('public', dir), 'pdf', (f) => {
