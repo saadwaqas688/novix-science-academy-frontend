@@ -1,4 +1,36 @@
 {
+  "10/physics/1": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-1.pdf",
+      "sizeBytes": 889475,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
+  "10/physics/2": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-2.pdf",
+      "sizeBytes": 854220,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
+  "10/physics/3": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-3.pdf",
+      "sizeBytes": 533283,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
+  "10/physics/4": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-4.pdf",
+      "sizeBytes": 444062,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
   "9/physics/2": [
     {
       "url": "/only-exercise/class-9/physics/ch-2.pdf",

@@ -2,7 +2,7 @@
   "10/physics/1": [
     {
       "url": "/chapter-notes/class-10/physics/ch-1.pdf",
-      "sizeBytes": 94847,
+      "sizeBytes": 164452,
       "part": "",
       "title": "Chapter notes (SLO & concept based)"
     }
@@ -10,7 +10,23 @@
   "10/physics/2": [
     {
       "url": "/chapter-notes/class-10/physics/ch-2.pdf",
-      "sizeBytes": 80150,
+      "sizeBytes": 155367,
+      "part": "",
+      "title": "Chapter notes (SLO & concept based)"
+    }
+  ],
+  "10/physics/3": [
+    {
+      "url": "/chapter-notes/class-10/physics/ch-3.pdf",
+      "sizeBytes": 107378,
+      "part": "",
+      "title": "Chapter notes (SLO & concept based)"
+    }
+  ],
+  "10/physics/4": [
+    {
+      "url": "/chapter-notes/class-10/physics/ch-4.pdf",
+      "sizeBytes": 147597,
       "part": "",
       "title": "Chapter notes (SLO & concept based)"
     }

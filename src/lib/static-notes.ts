@@ -5,6 +5,7 @@ import numericalsManifest from './numericals-manifest.json';
 import srqManifest from './srq-manifest.json';
 import onlyExerciseManifest from './only-exercise-manifest.json';
 import shortNotesManifest from './short-notes-manifest.json';
+import oldChapterNotesManifest from './old-chapter-notes-manifest.json';
 
 export type StaticNote = { fileUrl: string; fileName: string; sizeBytes: number; title: string };
 
@@ -53,4 +54,9 @@ export function staticOnlyExercise(subjectSlug: string, classLevel: string, chap
 /** Short chapter notes (Q&A boxes + exam focus summaries): public/short-notes/class-<n>/<subject>/ch-<n>.pdf */
 export function staticShortNotes(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
   return staticNotes(subjectSlug, classLevel, chapterNumber, shortNotesManifest as Manifest, 'short-notes');
+}
+
+/** Earlier SLO-format chapter notes kept after the map-format Chapter Notes replaced them: public/old-chapter-notes/class-<n>/<subject>/ch-<n>.pdf */
+export function staticOldChapterNotes(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
+  return staticNotes(subjectSlug, classLevel, chapterNumber, oldChapterNotesManifest as Manifest, 'old-chapter-notes');
 }

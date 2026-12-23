@@ -3,11 +3,11 @@
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { useQuery } from '@tanstack/react-query';
-import { BookOpen, BookOpenCheck, Calculator, Check, ClipboardList, MessageSquareText, GraduationCap, ChevronLeft, ChevronRight, Clock, Download, Eye, FileText, ListChecks, Play, Target, Video } from 'lucide-react';
+import { BookOpen, BookOpenCheck, Calculator, Check, ClipboardList, MessageSquareText, GraduationCap, History, ChevronLeft, ChevronRight, Clock, Download, Eye, FileText, ListChecks, Play, Target, Video } from 'lucide-react';
 import { api } from '@/lib/api';
 import type { ChapterPage } from '@/lib/types';
 import { subjectCover } from '@/lib/subjects';
-import { staticChapterNotes, staticNotes, staticNumericals, staticOnlyExercise, staticShortNotes, staticSrq, staticStudentNotes, type StaticNote } from '@/lib/static-notes';
+import { staticChapterNotes, staticNotes, staticNumericals, staticOldChapterNotes, staticOnlyExercise, staticShortNotes, staticSrq, staticStudentNotes, type StaticNote } from '@/lib/static-notes';
 import { chapterQuizzes, quizHref, quizKey } from '@/lib/quizzes';
 import type { QuizBest } from '@/lib/types';
 import { fmtSize, youtubeThumb } from '@/lib/utils';
@@ -42,6 +42,7 @@ function Chapter() {
   const srqList = staticSrq(subject.slug, chapter.classLevel, chapter.number);
   const onlyExerciseList = staticOnlyExercise(subject.slug, chapter.classLevel, chapter.number);
   const shortNotesList = staticShortNotes(subject.slug, chapter.classLevel, chapter.number);
+  const oldChapterNotesList = staticOldChapterNotes(subject.slug, chapter.classLevel, chapter.number);
   const cover = subjectCover(subject.slug, subject.color);
   const tests = [
     ...assessments.map((a) => ({ key: `t${a.id}`, topic: a.topic, count: a.questionCount, best: a.bestScore, attempts: a.attemptCount, href: `/test/${a.id}` })),
@@ -72,6 +73,7 @@ function Chapter() {
           <TabsTrigger value="only-exercise"><ClipboardList /> Only Exercise</TabsTrigger>
           <TabsTrigger value="chapter-notes"><BookOpen /> Chapter Notes</TabsTrigger>
           <TabsTrigger value="short-notes"><BookOpenCheck /> Short Chapter Notes</TabsTrigger>
+          {oldChapterNotesList.length > 0 && <TabsTrigger value="old-chapter-notes"><History /> Old Chapter Notes</TabsTrigger>}
           <TabsTrigger value="srq"><MessageSquareText /> Short Response Questions</TabsTrigger>
           <TabsTrigger value="numericals"><Calculator /> Numerical Problems</TabsTrigger>
           <TabsTrigger value="student"><GraduationCap /> Student</TabsTrigger>
@@ -94,6 +96,12 @@ function Chapter() {
         <TabsContent value="short-notes">
           {shortNotesList.length ? <PdfList items={shortNotesList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={BookOpenCheck} text="Short chapter notes (Q&amp;A boxes with exam focus) for this chapter will be uploaded soon." />}
         </TabsContent>
+
+        {oldChapterNotesList.length > 0 && (
+          <TabsContent value="old-chapter-notes">
+            <PdfList items={oldChapterNotesList} back={`/chapters/${chapter.id}`} />
+          </TabsContent>
+        )}
 
         <TabsContent value="srq">
           {srqList.length ? <PdfList items={srqList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={MessageSquareText} text="Exercise short response questions with answers for this chapter will be uploaded soon." />}
