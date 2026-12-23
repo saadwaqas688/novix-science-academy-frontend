@@ -7,6 +7,30 @@
       "title": "Only exercise (short questions + numericals)"
     }
   ],
+  "10/physics/10": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-10.pdf",
+      "sizeBytes": 461362,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
+  "10/physics/11": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-11.pdf",
+      "sizeBytes": 563355,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
+  "10/physics/12": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-12.pdf",
+      "sizeBytes": 639041,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
   "10/physics/2": [
     {
       "url": "/only-exercise/class-10/physics/ch-2.pdf",
@@ -51,6 +75,22 @@
     {
       "url": "/only-exercise/class-10/physics/ch-7.pdf",
       "sizeBytes": 547540,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
+  "10/physics/8": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-8.pdf",
+      "sizeBytes": 572681,
+      "part": "",
+      "title": "Only exercise (short questions + numericals)"
+    }
+  ],
+  "10/physics/9": [
+    {
+      "url": "/only-exercise/class-10/physics/ch-9.pdf",
+      "sizeBytes": 360871,
       "part": "",
       "title": "Only exercise (short questions + numericals)"
     }
