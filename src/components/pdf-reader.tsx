@@ -29,6 +29,11 @@ function loadPdfJs(): Promise<PdfJs> {
   return pdfjsPromise;
 }
 
+/** Load pdf.js now (while online) so the reader also works later without internet. */
+export function warmPdfJs() {
+  return loadPdfJs().then(() => fetch('/pdfjs/pdf.worker.min.mjs')).then(() => undefined);
+}
+
 /* ---------- main viewer ---------- */
 
 export function PdfReader({ fileUrl }: { fileUrl: string }) {
@@ -52,7 +57,7 @@ export function PdfReader({ fileUrl }: { fileUrl: string }) {
     let cancelled = false; let loaded: PDFDocumentProxy | null = null;
     setDoc(null); setLoadError('');
     loadPdfJs()
-      .then((lib) => lib.getDocument({ url: fileUrl }).promise)
+      .then((lib) => lib.getDocument({ url: fileUrl, disableRange: true }).promise)
       .then((d) => { loaded = d; if (!cancelled) setDoc(d); else d.destroy(); })
       .catch((e) => { if (!cancelled) setLoadError(errMsg(e)); });
     return () => { cancelled = true; loaded?.destroy(); };

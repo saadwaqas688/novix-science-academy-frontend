@@ -2,13 +2,21 @@
 
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { BarChart3, BookOpen, Home, LayoutDashboard, LogOut, User as UserIcon } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { BarChart3, BookOpen, FolderDown, Home, LayoutDashboard, LogOut, User as UserIcon } from 'lucide-react';
 import { useAuth } from '@/lib/auth';
 import { cn, initials } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from '@/components/ui/misc';
 import { Logo } from '@/components/common';
 import { DownloadAppHeaderButton } from '@/components/download-app';
+import { offlineSupported } from '@/lib/offline';
+
+function useOfflineNav() {
+  const [on, setOn] = useState(false);
+  useEffect(() => { setOn(offlineSupported()); }, []);
+  return on;
+}
 
 const isActive = (path: string, key: string) =>
   key === '/' ? path === '/' : key === '/courses' ? /^\/(courses|chapters|results|quiz-result)/.test(path) : path.startsWith(key);
@@ -21,6 +29,7 @@ export function SiteHeader() {
   const { user, logout } = useAuth();
   const path = usePathname();
   const router = useRouter();
+  const offlineNav = useOfflineNav();
   const links = [{ href: '/', label: 'Home' }, { href: '/courses', label: 'Courses' }, ...(user ? [{ href: '/progress', label: 'My progress' }] : [])];
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-xl">
@@ -50,6 +59,7 @@ export function SiteHeader() {
               {user.role === 'admin' && <DropdownMenuItem onSelect={() => router.push('/admin')}><LayoutDashboard />Admin panel</DropdownMenuItem>}
               <DropdownMenuItem onSelect={() => router.push('/profile')}><UserIcon />Profile</DropdownMenuItem>
               <DropdownMenuItem onSelect={() => router.push('/progress')}><BarChart3 />My progress</DropdownMenuItem>
+              {offlineNav && <DropdownMenuItem onSelect={() => { window.location.href = '/offline-notes'; }}><FolderDown />Offline Notes</DropdownMenuItem>}
               <DropdownMenuSeparator />
               <DropdownMenuItem onSelect={() => { logout(); router.push('/'); }}><LogOut />Sign out</DropdownMenuItem>
             </DropdownMenuContent>
@@ -67,11 +77,13 @@ export function SiteHeader() {
 
 export function BottomNav() {
   const { user } = useAuth();
+  const offlineNav = useOfflineNav();
   const path = usePathname();
   const items = [
     { href: '/', label: 'Home', icon: Home, key: '/' },
     { href: '/courses', label: 'Courses', icon: BookOpen, key: '/courses' },
     { href: user ? '/progress' : '/login', label: 'Progress', icon: BarChart3, key: '/progress' },
+    ...(offlineNav ? [{ href: '/offline-notes', label: 'Offline', icon: FolderDown, key: '/offline-notes' }] : []),
     { href: user ? '/profile' : '/login', label: user ? 'Profile' : 'Sign in', icon: UserIcon, key: user ? '/profile' : '/login' },
   ];
   return (

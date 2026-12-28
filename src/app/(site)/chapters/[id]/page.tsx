@@ -12,6 +12,7 @@ import { chapterQuizzes, quizHref, quizKey } from '@/lib/quizzes';
 import type { QuizBest } from '@/lib/types';
 import { fmtSize, youtubeThumb } from '@/lib/utils';
 import { openOutside } from '@/lib/native';
+import { SaveOfflineButton } from '@/components/offline-ui';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/misc';
@@ -84,41 +85,41 @@ function Chapter() {
         </TabsList>
 
         <TabsContent value="notes">
-          {notesList.length ? <PdfList items={notesList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={FileText} text="Notes for this chapter are being prepared and will be uploaded soon." />}
+          {notesList.length ? <PdfList items={notesList} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={FileText} text="Notes for this chapter are being prepared and will be uploaded soon." />}
         </TabsContent>
 
         <TabsContent value="only-exercise">
-          {onlyExerciseList.length ? <PdfList items={onlyExerciseList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={ClipboardList} text="Exercise short questions and numericals for this chapter will be uploaded soon." />}
+          {onlyExerciseList.length ? <PdfList items={onlyExerciseList} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={ClipboardList} text="Exercise short questions and numericals for this chapter will be uploaded soon." />}
         </TabsContent>
 
         <TabsContent value="chapter-notes">
-          {chapterNotesList.length ? <PdfList items={chapterNotesList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={BookOpen} text="Topic-wise chapter notes (SLO and concept based) for this chapter will be uploaded soon." />}
+          {chapterNotesList.length ? <PdfList items={chapterNotesList} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={BookOpen} text="Topic-wise chapter notes (SLO and concept based) for this chapter will be uploaded soon." />}
         </TabsContent>
 
         <TabsContent value="short-notes">
-          {shortNotesList.length ? <PdfList items={shortNotesList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={BookOpenCheck} text="Short chapter notes (Q&amp;A boxes with exam focus) for this chapter will be uploaded soon." />}
+          {shortNotesList.length ? <PdfList items={shortNotesList} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={BookOpenCheck} text="Short chapter notes (Q&amp;A boxes with exam focus) for this chapter will be uploaded soon." />}
         </TabsContent>
 
         <TabsContent value="short-notes-v2">
-          {shortNotesV2List.length ? <PdfList items={shortNotesV2List} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={ListChecks} text="Short chapter notes Version 2 (questions with short answers) for this chapter will be uploaded soon." />}
+          {shortNotesV2List.length ? <PdfList items={shortNotesV2List} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={ListChecks} text="Short chapter notes Version 2 (questions with short answers) for this chapter will be uploaded soon." />}
         </TabsContent>
 
         {oldChapterNotesList.length > 0 && (
           <TabsContent value="old-chapter-notes">
-            <PdfList items={oldChapterNotesList} back={`/chapters/${chapter.id}`} />
+            <PdfList items={oldChapterNotesList} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} />
           </TabsContent>
         )}
 
         <TabsContent value="srq">
-          {srqList.length ? <PdfList items={srqList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={MessageSquareText} text="Exercise short response questions with answers for this chapter will be uploaded soon." />}
+          {srqList.length ? <PdfList items={srqList} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={MessageSquareText} text="Exercise short response questions with answers for this chapter will be uploaded soon." />}
         </TabsContent>
 
         <TabsContent value="numericals">
-          {numericalsList.length ? <PdfList items={numericalsList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={Calculator} text="Numerical problems with step by step solutions for this chapter will be uploaded soon." />}
+          {numericalsList.length ? <PdfList items={numericalsList} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={Calculator} text="Numerical problems with step by step solutions for this chapter will be uploaded soon." />}
         </TabsContent>
 
         <TabsContent value="student">
-          {studentNotesList.length ? <PdfList items={studentNotesList} back={`/chapters/${chapter.id}`} /> : <ComingSoon icon={GraduationCap} text="Short student notes (version 2) for this chapter will be uploaded soon." />}
+          {studentNotesList.length ? <PdfList items={studentNotesList} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={GraduationCap} text="Short student notes (version 2) for this chapter will be uploaded soon." />}
         </TabsContent>
 
         <TabsContent value="videos">
@@ -174,7 +175,7 @@ function Chapter() {
   );
 }
 
-function PdfList({ items, back }: { items: StaticNote[]; back: string }) {
+function PdfList({ items, back, group }: { items: StaticNote[]; back: string; group: string }) {
   const readerHref = (n: StaticNote) => `/read?f=${encodeURIComponent(n.fileUrl)}&t=${encodeURIComponent(n.title)}&back=${encodeURIComponent(back)}`;
   const inApp = (n: StaticNote) => /^\/[\w\-./]+\.pdf$/i.test(n.fileUrl);
   return (
@@ -186,11 +187,12 @@ function PdfList({ items, back }: { items: StaticNote[]; back: string }) {
             <h4 className="truncate font-bold">{notes.title}</h4>
             <p className="truncate text-[13px] text-muted-foreground">{notes.fileName} · {fmtSize(notes.sizeBytes)}</p>
           </div>
-          <div className="flex w-full gap-2 sm:w-auto">
+          <div className="flex w-full flex-wrap gap-2 sm:w-auto sm:flex-nowrap">
             {inApp(notes)
               ? <Button asChild variant="secondary" size="sm" className="flex-1 sm:flex-none"><Link href={readerHref(notes)}><Eye /> View</Link></Button>
               : <Button asChild variant="secondary" size="sm" className="flex-1 sm:flex-none"><a href={notes.fileUrl} target="_blank" rel="noopener" onClick={(e) => openOutside(e, notes.fileUrl)}><Eye /> View</a></Button>}
             <Button asChild variant="outline" size="sm" className="flex-1 sm:flex-none"><a href={notes.fileUrl} download={notes.fileName} onClick={(e) => openOutside(e, notes.fileUrl)}><Download /> Download</a></Button>
+            {inApp(notes) && <SaveOfflineButton url={notes.fileUrl} title={notes.title} group={group} />}
           </div>
         </div>
       ))}
