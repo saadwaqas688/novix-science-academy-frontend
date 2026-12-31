@@ -7,7 +7,7 @@ import { BookOpen, BookOpenCheck, Calculator, Check, ClipboardList, MessageSquar
 import { api } from '@/lib/api';
 import type { ChapterPage } from '@/lib/types';
 import { subjectCover } from '@/lib/subjects';
-import { staticChapterNotes, staticNotes, staticNumericals, staticOldChapterNotes, staticOnlyExercise, staticShortNotes, staticShortNotesV2, staticSrq, staticStudentNotes, type StaticNote } from '@/lib/static-notes';
+import { staticChapterNotes, staticNotes, staticNumericals, staticOldChapterNotes, staticOnlyExercise, staticShortNotes, staticShortNotesV2, staticShortNotesV3, staticSrq, staticStudentNotes, type StaticNote } from '@/lib/static-notes';
 import { chapterQuizzes, quizHref, quizKey } from '@/lib/quizzes';
 import type { QuizBest } from '@/lib/types';
 import { fmtSize, youtubeThumb } from '@/lib/utils';
@@ -44,6 +44,7 @@ function Chapter() {
   const onlyExerciseList = staticOnlyExercise(subject.slug, chapter.classLevel, chapter.number);
   const shortNotesList = staticShortNotes(subject.slug, chapter.classLevel, chapter.number);
   const shortNotesV2List = staticShortNotesV2(subject.slug, chapter.classLevel, chapter.number);
+  const shortNotesV3List = staticShortNotesV3(subject.slug, chapter.classLevel, chapter.number);
   const oldChapterNotesList = staticOldChapterNotes(subject.slug, chapter.classLevel, chapter.number);
   const cover = subjectCover(subject.slug, subject.color);
   const tests = [
@@ -76,6 +77,7 @@ function Chapter() {
           <TabsTrigger value="chapter-notes"><BookOpen /> Chapter Notes</TabsTrigger>
           <TabsTrigger value="short-notes"><BookOpenCheck /> Short Chapter Notes</TabsTrigger>
           <TabsTrigger value="short-notes-v2"><ListChecks /> Short Chapter Notes V2</TabsTrigger>
+          <TabsTrigger value="short-notes-v3"><ListChecks /> Short Chapter Notes V3</TabsTrigger>
           {oldChapterNotesList.length > 0 && <TabsTrigger value="old-chapter-notes"><History /> Old Chapter Notes</TabsTrigger>}
           <TabsTrigger value="srq"><MessageSquareText /> Short Response Questions</TabsTrigger>
           <TabsTrigger value="numericals"><Calculator /> Numerical Problems</TabsTrigger>
@@ -102,6 +104,9 @@ function Chapter() {
 
         <TabsContent value="short-notes-v2">
           {shortNotesV2List.length ? <PdfList items={shortNotesV2List} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={ListChecks} text="Short chapter notes Version 2 (questions with short answers) for this chapter will be uploaded soon." />}
+        </TabsContent>
+        <TabsContent value="short-notes-v3">
+          {shortNotesV3List.length ? <PdfList items={shortNotesV3List} back={`/chapters/${chapter.id}`} group={`${subject.name} · Class ${chapter.classLevel} · Chapter ${chapter.number}: ${chapter.title}`} /> : <ComingSoon icon={ListChecks} text="Short chapter notes Version 3 (short answers, self assessment and exercise) for this chapter will be uploaded soon." />}
         </TabsContent>
 
         {oldChapterNotesList.length > 0 && (
