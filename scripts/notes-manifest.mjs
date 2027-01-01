@@ -42,6 +42,7 @@ fs.writeFileSync(path.resolve('src/lib/notes-manifest.json'), JSON.stringify(not
 //   public/short-notes/...    -> src/lib/short-notes-manifest.json    (chapter Q&A boxes + exam focus summaries)
 //   public/short-notes-v2/...  -> src/lib/short-notes-v2-manifest.json (questions with short answers only)
 //   public/short-notes-v3/...  -> src/lib/short-notes-v3-manifest.json (short answers + self assessment + exercise)
+//   public/short-notes-v4/...  -> src/lib/short-notes-v4-manifest.json (Version 3 with shorter answers)
 //   public/old-chapter-notes/... -> src/lib/old-chapter-notes-manifest.json (earlier SLO-format chapter notes)
 for (const [dir, out, defaultTitle] of [
   ['chapter-notes', 'chapter-notes-manifest.json', 'Chapter notes (SLO & concept based)'],
@@ -52,6 +53,7 @@ for (const [dir, out, defaultTitle] of [
   ['short-notes', 'short-notes-manifest.json', 'Short chapter notes (Q&A boxes + exam focus)'],
   ['short-notes-v2', 'short-notes-v2-manifest.json', 'Short chapter notes Version 2 (questions with short answers)'],
   ['short-notes-v3', 'short-notes-v3-manifest.json', 'Short chapter notes Version 3 (short answers, self assessment and exercise)'],
+  ['short-notes-v4', 'short-notes-v4-manifest.json', 'Short chapter notes Version 4 (shorter answers, self assessment and exercise)'],
   ['old-chapter-notes', 'old-chapter-notes-manifest.json', 'Old chapter notes (SLO & concept based)'],
 ]) {
   const extra = {};

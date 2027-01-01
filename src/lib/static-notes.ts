@@ -8,6 +8,7 @@ import shortNotesManifest from './short-notes-manifest.json';
 import oldChapterNotesManifest from './old-chapter-notes-manifest.json';
 import shortNotesV2Manifest from './short-notes-v2-manifest.json';
 import shortNotesV3Manifest from './short-notes-v3-manifest.json';
+import shortNotesV4Manifest from './short-notes-v4-manifest.json';
 
 export type StaticNote = { fileUrl: string; fileName: string; sizeBytes: number; title: string };
 
@@ -66,6 +67,11 @@ export function staticShortNotesV2(subjectSlug: string, classLevel: string, chap
 /** Short chapter notes Version 3 (short answers + self assessment + exercise): public/short-notes-v3/class-<n>/<subject>/ch-<n>.pdf */
 export function staticShortNotesV3(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
   return staticNotes(subjectSlug, classLevel, chapterNumber, shortNotesV3Manifest as Manifest, 'short-notes-v3');
+}
+
+/** Short chapter notes Version 4 (V3 with shorter answers): public/short-notes-v4/class-<n>/<subject>/ch-<n>.pdf */
+export function staticShortNotesV4(subjectSlug: string, classLevel: string, chapterNumber: number): StaticNote[] {
+  return staticNotes(subjectSlug, classLevel, chapterNumber, shortNotesV4Manifest as Manifest, 'short-notes-v4');
 }
 
 /** Earlier SLO-format chapter notes kept after the map-format Chapter Notes replaced them: public/old-chapter-notes/class-<n>/<subject>/ch-<n>.pdf */
